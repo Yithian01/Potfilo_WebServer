@@ -1,0 +1,2792 @@
+{
+  "Battlecraft_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Battlecraft_T1_DisplayName\", \"전투의 1\")",
+    "groupId": "Battlecraft",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 1,
+        "maxValue": 2,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 1,
+        "maxValue": 3,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Battlecraft_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Battlecraft_T2_DisplayName\", \"전투의 2\")",
+    "groupId": "Battlecraft",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 48,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 3,
+        "maxValue": 4,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 4,
+        "maxValue": 6,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Battlecraft_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Battlecraft_T3_DisplayName\", \"전투의 3\")",
+    "groupId": "Battlecraft",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 36,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 5,
+        "maxValue": 7,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 7,
+        "maxValue": 11,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Battlecraft_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Battlecraft_T4_DisplayName\", \"전투의 4\")",
+    "groupId": "Battlecraft",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 24,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 8,
+        "maxValue": 11,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 12,
+        "maxValue": 18,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Battlecraft_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Battlecraft_T5_DisplayName\", \"전투의 5\")",
+    "groupId": "Battlecraft",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 12,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 12,
+        "maxValue": 16,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 19,
+        "maxValue": 27,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Damage_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Damage_T1_DisplayName\", \"파괴 1\")",
+    "groupId": "Damage",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 100,
+    "allowedItemTypes": [
+      "Weapon"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 2,
+        "maxValue": 4,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Damage_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Damage_T2_DisplayName\", \"파괴 2\")",
+    "groupId": "Damage",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 80,
+    "allowedItemTypes": [
+      "Weapon"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 5,
+        "maxValue": 8,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Damage_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Damage_T3_DisplayName\", \"파괴 3\")",
+    "groupId": "Damage",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Weapon"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 9,
+        "maxValue": 14,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Damage_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Damage_T4_DisplayName\", \"파괴 4\")",
+    "groupId": "Damage",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 40,
+    "allowedItemTypes": [
+      "Weapon"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 15,
+        "maxValue": 22,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Damage_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Damage_T5_DisplayName\", \"파괴 5\")",
+    "groupId": "Damage",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 20,
+    "allowedItemTypes": [
+      "Weapon"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 23,
+        "maxValue": 32,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Endurance_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Endurance_T1_DisplayName\", \"지구력 1\")",
+    "groupId": "Endurance",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 100,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 10,
+        "maxValue": 20,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Endurance_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Endurance_T2_DisplayName\", \"지구력 2\")",
+    "groupId": "Endurance",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 80,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 21,
+        "maxValue": 35,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Endurance_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Endurance_T3_DisplayName\", \"지구력 3\")",
+    "groupId": "Endurance",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 36,
+        "maxValue": 55,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Endurance_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Endurance_T4_DisplayName\", \"지구력 4\")",
+    "groupId": "Endurance",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 40,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 56,
+        "maxValue": 80,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Endurance_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Endurance_T5_DisplayName\", \"지구력 5\")",
+    "groupId": "Endurance",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 20,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 81,
+        "maxValue": 110,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Ferocity_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Ferocity_T1_DisplayName\", \"맹렬함의 1\")",
+    "groupId": "Ferocity",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "AddPercent",
+        "minValue": 4,
+        "maxValue": 8,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 4,
+        "maxValue": 8,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Ferocity_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Ferocity_T2_DisplayName\", \"맹렬함의 2\")",
+    "groupId": "Ferocity",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 48,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "AddPercent",
+        "minValue": 9,
+        "maxValue": 15,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 9,
+        "maxValue": 15,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Ferocity_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Ferocity_T3_DisplayName\", \"맹렬함의 3\")",
+    "groupId": "Ferocity",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 36,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "AddPercent",
+        "minValue": 16,
+        "maxValue": 25,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 16,
+        "maxValue": 25,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Ferocity_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Ferocity_T4_DisplayName\", \"맹렬함의 4\")",
+    "groupId": "Ferocity",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 24,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "AddPercent",
+        "minValue": 26,
+        "maxValue": 38,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 26,
+        "maxValue": 38,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Ferocity_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Ferocity_T5_DisplayName\", \"맹렬함의 5\")",
+    "groupId": "Ferocity",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 12,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "AddPercent",
+        "minValue": 39,
+        "maxValue": 52,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 39,
+        "maxValue": 52,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Fleet_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Fleet_T1_DisplayName\", \"질주 1\")",
+    "groupId": "Fleet",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 100,
+    "allowedItemTypes": [
+      "Boots"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MoveSpeed",
+        "operation": "AddPercent",
+        "minValue": 5,
+        "maxValue": 10,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Fleet_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Fleet_T2_DisplayName\", \"질주 2\")",
+    "groupId": "Fleet",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 80,
+    "allowedItemTypes": [
+      "Boots"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MoveSpeed",
+        "operation": "AddPercent",
+        "minValue": 11,
+        "maxValue": 20,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Fleet_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Fleet_T3_DisplayName\", \"질주 3\")",
+    "groupId": "Fleet",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Boots"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MoveSpeed",
+        "operation": "AddPercent",
+        "minValue": 21,
+        "maxValue": 30,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Fleet_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Fleet_T4_DisplayName\", \"질주 4\")",
+    "groupId": "Fleet",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 40,
+    "allowedItemTypes": [
+      "Boots"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MoveSpeed",
+        "operation": "AddPercent",
+        "minValue": 31,
+        "maxValue": 35,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Fleet_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Fleet_T5_DisplayName\", \"질주 5\")",
+    "groupId": "Fleet",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 20,
+    "allowedItemTypes": [
+      "Boots"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MoveSpeed",
+        "operation": "AddPercent",
+        "minValue": 36,
+        "maxValue": 40,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Fortitude_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Fortitude_T1_DisplayName\", \"불굴의 1\")",
+    "groupId": "Fortitude",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 1,
+        "maxValue": 3,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 4,
+        "maxValue": 8,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Fortitude_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Fortitude_T2_DisplayName\", \"불굴의 2\")",
+    "groupId": "Fortitude",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 48,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 4,
+        "maxValue": 6,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 9,
+        "maxValue": 15,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Fortitude_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Fortitude_T3_DisplayName\", \"불굴의 3\")",
+    "groupId": "Fortitude",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 36,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 7,
+        "maxValue": 11,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 16,
+        "maxValue": 25,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Fortitude_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Fortitude_T4_DisplayName\", \"불굴의 4\")",
+    "groupId": "Fortitude",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 24,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 12,
+        "maxValue": 18,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 26,
+        "maxValue": 38,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Fortitude_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Fortitude_T5_DisplayName\", \"불굴의 5\")",
+    "groupId": "Fortitude",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 12,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 19,
+        "maxValue": 27,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 39,
+        "maxValue": 52,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Guard_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Guard_T1_DisplayName\", \"수호 1\")",
+    "groupId": "Guard",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 100,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 3,
+        "maxValue": 6,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Guard_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Guard_T2_DisplayName\", \"수호 2\")",
+    "groupId": "Guard",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 80,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 7,
+        "maxValue": 12,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Guard_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Guard_T3_DisplayName\", \"수호 3\")",
+    "groupId": "Guard",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 13,
+        "maxValue": 22,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Guard_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Guard_T4_DisplayName\", \"수호 4\")",
+    "groupId": "Guard",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 40,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 23,
+        "maxValue": 36,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Guard_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Guard_T5_DisplayName\", \"수호 5\")",
+    "groupId": "Guard",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 20,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "minValue": 37,
+        "maxValue": 55,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Power_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Power_T1_DisplayName\", \"위력 1\")",
+    "groupId": "Power",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 100,
+    "allowedItemTypes": [
+      "Weapon"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "AddPercent",
+        "minValue": 10,
+        "maxValue": 20,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Power_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Power_T2_DisplayName\", \"위력 2\")",
+    "groupId": "Power",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 80,
+    "allowedItemTypes": [
+      "Weapon"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "AddPercent",
+        "minValue": 21,
+        "maxValue": 35,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Power_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Power_T3_DisplayName\", \"위력 3\")",
+    "groupId": "Power",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Weapon"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "AddPercent",
+        "minValue": 36,
+        "maxValue": 55,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Power_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Power_T4_DisplayName\", \"위력 4\")",
+    "groupId": "Power",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 40,
+    "allowedItemTypes": [
+      "Weapon"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "AddPercent",
+        "minValue": 56,
+        "maxValue": 80,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Power_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Power_T5_DisplayName\", \"위력 5\")",
+    "groupId": "Power",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 20,
+    "allowedItemTypes": [
+      "Weapon"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "AddPercent",
+        "minValue": 81,
+        "maxValue": 110,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Precision_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Precision_T1_DisplayName\", \"기민한 1\")",
+    "groupId": "Precision",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 1,
+        "maxValue": 2,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "AddPercent",
+        "minValue": 2,
+        "maxValue": 4,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Precision_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Precision_T2_DisplayName\", \"기민한 2\")",
+    "groupId": "Precision",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 48,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 3,
+        "maxValue": 4,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "AddPercent",
+        "minValue": 5,
+        "maxValue": 6,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Precision_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Precision_T3_DisplayName\", \"기민한 3\")",
+    "groupId": "Precision",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 36,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 5,
+        "maxValue": 7,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "AddPercent",
+        "minValue": 7,
+        "maxValue": 9,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Precision_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Precision_T4_DisplayName\", \"기민한 4\")",
+    "groupId": "Precision",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 24,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 8,
+        "maxValue": 11,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "AddPercent",
+        "minValue": 10,
+        "maxValue": 12,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Precision_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Precision_T5_DisplayName\", \"기민한 5\")",
+    "groupId": "Precision",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 12,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "minValue": 12,
+        "maxValue": 16,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "AddPercent",
+        "minValue": 13,
+        "maxValue": 15,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Protection_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Protection_T1_DisplayName\", \"견고 1\")",
+    "groupId": "Protection",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 100,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "AddPercent",
+        "minValue": 10,
+        "maxValue": 20,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Protection_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Protection_T2_DisplayName\", \"견고 2\")",
+    "groupId": "Protection",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 80,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "AddPercent",
+        "minValue": 21,
+        "maxValue": 35,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Protection_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Protection_T3_DisplayName\", \"견고 3\")",
+    "groupId": "Protection",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "AddPercent",
+        "minValue": 36,
+        "maxValue": 55,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Protection_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Protection_T4_DisplayName\", \"견고 4\")",
+    "groupId": "Protection",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 40,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "AddPercent",
+        "minValue": 56,
+        "maxValue": 80,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Protection_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Protection_T5_DisplayName\", \"견고 5\")",
+    "groupId": "Protection",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 20,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "DefensePower",
+        "operation": "AddPercent",
+        "minValue": 81,
+        "maxValue": 110,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Pursuit_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Pursuit_T1_DisplayName\", \"추격의 1\")",
+    "groupId": "Pursuit",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MoveSpeed",
+        "operation": "AddPercent",
+        "minValue": 2,
+        "maxValue": 4,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 4,
+        "maxValue": 8,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Pursuit_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Pursuit_T2_DisplayName\", \"추격의 2\")",
+    "groupId": "Pursuit",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 48,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MoveSpeed",
+        "operation": "AddPercent",
+        "minValue": 5,
+        "maxValue": 8,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 9,
+        "maxValue": 15,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Pursuit_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Pursuit_T3_DisplayName\", \"추격의 3\")",
+    "groupId": "Pursuit",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 36,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MoveSpeed",
+        "operation": "AddPercent",
+        "minValue": 9,
+        "maxValue": 12,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 16,
+        "maxValue": 25,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Pursuit_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Pursuit_T4_DisplayName\", \"추격의 4\")",
+    "groupId": "Pursuit",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 24,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MoveSpeed",
+        "operation": "AddPercent",
+        "minValue": 13,
+        "maxValue": 16,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 26,
+        "maxValue": 38,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Pursuit_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Pursuit_T5_DisplayName\", \"추격의 5\")",
+    "groupId": "Pursuit",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 12,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MoveSpeed",
+        "operation": "AddPercent",
+        "minValue": 17,
+        "maxValue": 20,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 39,
+        "maxValue": 52,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Quickness_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Quickness_T1_DisplayName\", \"신속 1\")",
+    "groupId": "Quickness",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 100,
+    "allowedItemTypes": [
+      "Weapon",
+      "Gloves"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackSpeed",
+        "operation": "AddPercent",
+        "minValue": 5,
+        "maxValue": 10,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Quickness_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Quickness_T2_DisplayName\", \"신속 2\")",
+    "groupId": "Quickness",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 80,
+    "allowedItemTypes": [
+      "Weapon",
+      "Gloves"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackSpeed",
+        "operation": "AddPercent",
+        "minValue": 11,
+        "maxValue": 15,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Quickness_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Quickness_T3_DisplayName\", \"신속 3\")",
+    "groupId": "Quickness",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Weapon",
+      "Gloves"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackSpeed",
+        "operation": "AddPercent",
+        "minValue": 16,
+        "maxValue": 20,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Quickness_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Quickness_T4_DisplayName\", \"신속 4\")",
+    "groupId": "Quickness",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 40,
+    "allowedItemTypes": [
+      "Weapon",
+      "Gloves"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackSpeed",
+        "operation": "AddPercent",
+        "minValue": 21,
+        "maxValue": 25,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Quickness_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Quickness_T5_DisplayName\", \"신속 5\")",
+    "groupId": "Quickness",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 20,
+    "allowedItemTypes": [
+      "Weapon",
+      "Gloves"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "AttackSpeed",
+        "operation": "AddPercent",
+        "minValue": 26,
+        "maxValue": 30,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Resolve_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Resolve_T1_DisplayName\", \"결의의 1\")",
+    "groupId": "Resolve",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 4,
+        "maxValue": 8,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 4,
+        "maxValue": 8,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Resolve_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Resolve_T2_DisplayName\", \"결의의 2\")",
+    "groupId": "Resolve",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 48,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 9,
+        "maxValue": 15,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 9,
+        "maxValue": 15,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Resolve_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Resolve_T3_DisplayName\", \"결의의 3\")",
+    "groupId": "Resolve",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 36,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 16,
+        "maxValue": 25,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 16,
+        "maxValue": 25,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Resolve_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Resolve_T4_DisplayName\", \"결의의 4\")",
+    "groupId": "Resolve",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 24,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 26,
+        "maxValue": 38,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 26,
+        "maxValue": 38,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Resolve_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Resolve_T5_DisplayName\", \"결의의 5\")",
+    "groupId": "Resolve",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 12,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 39,
+        "maxValue": 52,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "Flat",
+        "minValue": 39,
+        "maxValue": 52,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "StaminaReserve_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"StaminaReserve_T1_DisplayName\", \"인내의 1\")",
+    "groupId": "StaminaReserve",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 100,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxStamina",
+        "operation": "AddPercent",
+        "minValue": 5,
+        "maxValue": 10,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "StaminaReserve_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"StaminaReserve_T2_DisplayName\", \"인내의 2\")",
+    "groupId": "StaminaReserve",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 80,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxStamina",
+        "operation": "AddPercent",
+        "minValue": 11,
+        "maxValue": 15,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "StaminaReserve_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"StaminaReserve_T3_DisplayName\", \"인내의 3\")",
+    "groupId": "StaminaReserve",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxStamina",
+        "operation": "AddPercent",
+        "minValue": 16,
+        "maxValue": 20,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "StaminaReserve_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"StaminaReserve_T4_DisplayName\", \"인내의 4\")",
+    "groupId": "StaminaReserve",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 40,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxStamina",
+        "operation": "AddPercent",
+        "minValue": 21,
+        "maxValue": 25,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "StaminaReserve_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"StaminaReserve_T5_DisplayName\", \"인내의 5\")",
+    "groupId": "StaminaReserve",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 20,
+    "allowedItemTypes": [
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxStamina",
+        "operation": "AddPercent",
+        "minValue": 26,
+        "maxValue": 30,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Tenacity_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Tenacity_T1_DisplayName\", \"끈기의 1\")",
+    "groupId": "Tenacity",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 4,
+        "maxValue": 8,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "AddPercent",
+        "minValue": 2,
+        "maxValue": 4,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Tenacity_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Tenacity_T2_DisplayName\", \"끈기의 2\")",
+    "groupId": "Tenacity",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 48,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 9,
+        "maxValue": 15,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "AddPercent",
+        "minValue": 5,
+        "maxValue": 7,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Tenacity_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Tenacity_T3_DisplayName\", \"끈기의 3\")",
+    "groupId": "Tenacity",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 36,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 16,
+        "maxValue": 25,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "AddPercent",
+        "minValue": 8,
+        "maxValue": 10,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Tenacity_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Tenacity_T4_DisplayName\", \"끈기의 4\")",
+    "groupId": "Tenacity",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 24,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 26,
+        "maxValue": 38,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "AddPercent",
+        "minValue": 11,
+        "maxValue": 13,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Tenacity_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Tenacity_T5_DisplayName\", \"끈기의 5\")",
+    "groupId": "Tenacity",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 12,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 39,
+        "maxValue": 52,
+        "bIntegerRoll": true
+      },
+      {
+        "statType": "MaxStamina",
+        "operation": "AddPercent",
+        "minValue": 14,
+        "maxValue": 16,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Vigor_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Vigor_T1_DisplayName\", \"생명의 1\")",
+    "groupId": "Vigor",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 100,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "AddPercent",
+        "minValue": 3,
+        "maxValue": 5,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Vigor_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Vigor_T2_DisplayName\", \"생명의 2\")",
+    "groupId": "Vigor",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 80,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "AddPercent",
+        "minValue": 6,
+        "maxValue": 8,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Vigor_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Vigor_T3_DisplayName\", \"생명의 3\")",
+    "groupId": "Vigor",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "AddPercent",
+        "minValue": 9,
+        "maxValue": 12,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Vigor_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Vigor_T4_DisplayName\", \"생명의 4\")",
+    "groupId": "Vigor",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 40,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "AddPercent",
+        "minValue": 13,
+        "maxValue": 16,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Vigor_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Vigor_T5_DisplayName\", \"생명의 5\")",
+    "groupId": "Vigor",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 20,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "AddPercent",
+        "minValue": 17,
+        "maxValue": 20,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Prefix"
+  },
+  "Vitality_T1": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Vitality_T1_DisplayName\", \"활력 1\")",
+    "groupId": "Vitality",
+    "minItemLevel": 1,
+    "maxItemLevel": 0,
+    "weight": 100,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 10,
+        "maxValue": 20,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Vitality_T2": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Vitality_T2_DisplayName\", \"활력 2\")",
+    "groupId": "Vitality",
+    "minItemLevel": 15,
+    "maxItemLevel": 0,
+    "weight": 80,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 21,
+        "maxValue": 35,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Vitality_T3": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Vitality_T3_DisplayName\", \"활력 3\")",
+    "groupId": "Vitality",
+    "minItemLevel": 30,
+    "maxItemLevel": 0,
+    "weight": 60,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 36,
+        "maxValue": 55,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Vitality_T4": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Vitality_T4_DisplayName\", \"활력 4\")",
+    "groupId": "Vitality",
+    "minItemLevel": 50,
+    "maxItemLevel": 0,
+    "weight": 40,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 56,
+        "maxValue": 80,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  },
+  "Vitality_T5": {
+    "displayName": "NSLOCTEXT(\"DT_ItemAffixes [F213FED13FC5D891224E6A3CA7E559B1]\", \"Vitality_T5_DisplayName\", \"활력 5\")",
+    "groupId": "Vitality",
+    "minItemLevel": 70,
+    "maxItemLevel": 0,
+    "weight": 20,
+    "allowedItemTypes": [
+      "Weapon",
+      "Helmet",
+      "Armor",
+      "Gloves",
+      "Boots",
+      "Belt",
+      "Ring",
+      "Amulet"
+    ],
+    "allowedBaseIds": [],
+    "allowedQualities": [
+      "Magic",
+      "Rare"
+    ],
+    "effects": [
+      {
+        "statType": "MaxHp",
+        "operation": "Flat",
+        "minValue": 81,
+        "maxValue": 110,
+        "bIntegerRoll": true
+      }
+    ],
+    "affixKind": "Suffix"
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "source": {
+    "project": "PotfolioMH",
+    "assetRoot": "/Game/InGame/Datas",
+    "equipmentAssets": "PDA/Item",
+    "weaponAssets": "PDA/Weapon",
+    "dataTables": {
+      "equipmentBase": "DT_EquipmentBase",
+      "affixes": "DT_ItemAffixes",
+      "dropTables": "DT_ItemDrops",
+      "qualityRules": "DT_ItemQualityRules"
+    },
+    "slotPolicy": {
+      "Weapon": [
+        "left_weapon",
+        "right_weapon"
+      ],
+      "TwoHandedWeapon": [
+        "right_weapon"
+      ],
+      "Ring": [
+        "left_ring",
+        "right_ring"
+      ]
+    }
+  },
+  "files": {
+    "itemDefinitions": "item-definitions.json",
+    "equipmentBase": "equipment-base.json",
+    "affixes": "affixes.json",
+    "dropTables": "drop-tables.json",
+    "qualityRules": "quality-rules.json",
+    "weaponBehaviors": "weapon-behaviors.json"
+  },
+  "validation": {
+    "unresolvedDropEntries": [
+      {
+        "dropRow": "OneHandedAxe_High",
+        "entryIndex": 0,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_High",
+        "entryIndex": 1,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_High",
+        "entryIndex": 2,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_High",
+        "entryIndex": 3,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_High",
+        "entryIndex": 4,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_Low",
+        "entryIndex": 0,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_Low",
+        "entryIndex": 1,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_Low",
+        "entryIndex": 2,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_Low",
+        "entryIndex": 3,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_Low",
+        "entryIndex": 4,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_Mid",
+        "entryIndex": 0,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_Mid",
+        "entryIndex": 1,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_Mid",
+        "entryIndex": 2,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_Mid",
+        "entryIndex": 3,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedAxe_Mid",
+        "entryIndex": 4,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_High",
+        "entryIndex": 0,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_High",
+        "entryIndex": 1,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_High",
+        "entryIndex": 2,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_High",
+        "entryIndex": 3,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_High",
+        "entryIndex": 4,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_High",
+        "entryIndex": 5,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_Low",
+        "entryIndex": 0,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_Low",
+        "entryIndex": 1,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_Low",
+        "entryIndex": 2,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_Low",
+        "entryIndex": 3,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_Low",
+        "entryIndex": 4,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_Low",
+        "entryIndex": 5,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_Mid",
+        "entryIndex": 0,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_Mid",
+        "entryIndex": 1,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_Mid",
+        "entryIndex": 2,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_Mid",
+        "entryIndex": 3,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_Mid",
+        "entryIndex": 4,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedMace_Mid",
+        "entryIndex": 5,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_High",
+        "entryIndex": 0,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_High",
+        "entryIndex": 1,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_High",
+        "entryIndex": 2,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_High",
+        "entryIndex": 3,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_High",
+        "entryIndex": 4,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_High",
+        "entryIndex": 5,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_High",
+        "entryIndex": 6,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_High",
+        "entryIndex": 7,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Low",
+        "entryIndex": 0,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Low",
+        "entryIndex": 1,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Low",
+        "entryIndex": 2,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Low",
+        "entryIndex": 3,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Low",
+        "entryIndex": 4,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Low",
+        "entryIndex": 5,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Low",
+        "entryIndex": 6,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Low",
+        "entryIndex": 7,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Mid",
+        "entryIndex": 0,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Mid",
+        "entryIndex": 1,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Mid",
+        "entryIndex": 2,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Mid",
+        "entryIndex": 3,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Mid",
+        "entryIndex": 4,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Mid",
+        "entryIndex": 5,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Mid",
+        "entryIndex": 6,
+        "reason": "missingItemDefinition"
+      },
+      {
+        "dropRow": "OneHandedSword_Mid",
+        "entryIndex": 7,
+        "reason": "missingItemDefinition"
+      }
+    ],
+    "invalidInventorySize": []
+  }
+}

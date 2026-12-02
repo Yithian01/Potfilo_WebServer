@@ -1,0 +1,1247 @@
+{
+  "Accessories": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Ring/DA_Ring_1.DA_Ring_1'",
+        "weight": 35,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Ring_1"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Ring/DA_Ring_2.DA_Ring_2'",
+        "weight": 15,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Ring_2"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Amulet/DA_Amulet_1.DA_Amulet_1'",
+        "weight": 35,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Neckless_1"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Amulet/DA_Amulet_2.DA_Amulet_2'",
+        "weight": 15,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Neckless_2"
+      }
+    ]
+  },
+  "Armor_High": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_1_Elite.DA_Helmet_1_Elite'",
+        "weight": 40,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Helmet_1_Elite"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_1_Elite.DA_Armor_1_Elite'",
+        "weight": 35,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Armor_1_Elite"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Boots/DA_Boots_1_Elite.DA_Boots_1_Elite'",
+        "weight": 25,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Boots_1_Elite"
+      }
+    ]
+  },
+  "Armor_Low": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_1.DA_Helmet_1'",
+        "weight": 40,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Helmet_1"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_1.DA_Armor_1'",
+        "weight": 35,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Armor_1"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Boots/DA_Boots_1.DA_Boots_1'",
+        "weight": 25,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Boots_1"
+      }
+    ]
+  },
+  "Armor_Mid": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_1_Exceptional.DA_Helmet_1_Exceptional'",
+        "weight": 40,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Helmet_1_Exceptional"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_1_Exceptional.DA_Armor_1_Exceptional'",
+        "weight": 35,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Armor_1_Exceptional"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Boots/DA_Boots_1_Exceptional.DA_Boots_1_Exceptional'",
+        "weight": 25,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Boots_1_Exceptional"
+      }
+    ]
+  },
+  "BossEquipment_L01": {
+    "tCGroupId": "BossEquipment",
+    "mainMonsterLevel": 1,
+    "rollCount": 2,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 80,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Equipment_Low",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 20,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Accessories",
+        "definitionKey": null
+      }
+    ]
+  },
+  "BossEquipment_L30": {
+    "tCGroupId": "BossEquipment",
+    "mainMonsterLevel": 30,
+    "rollCount": 2,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 20,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Equipment_Low",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 60,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Equipment_Mid",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 20,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Accessories",
+        "definitionKey": null
+      }
+    ]
+  },
+  "BossEquipment_L60": {
+    "tCGroupId": "BossEquipment",
+    "mainMonsterLevel": 60,
+    "rollCount": 3,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 20,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Equipment_Mid",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 60,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Equipment_High",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 20,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Accessories",
+        "definitionKey": null
+      }
+    ]
+  },
+  "EliteBoss": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 3,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 80,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Equipment_High",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 20,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Accessories",
+        "definitionKey": null
+      }
+    ]
+  },
+  "Equipment_High": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 60,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Weapons_High",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 40,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Armor_High",
+        "definitionKey": null
+      }
+    ]
+  },
+  "Equipment_Low": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 60,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Weapons_Low",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 40,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Armor_Low",
+        "definitionKey": null
+      }
+    ]
+  },
+  "Equipment_Mid": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 60,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Weapons_Mid",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 40,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Armor_Mid",
+        "definitionKey": null
+      }
+    ]
+  },
+  "ExceptionalMonster": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 2,
+    "noDropWeight": 50,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 85,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Equipment_Mid",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 15,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Accessories",
+        "definitionKey": null
+      }
+    ]
+  },
+  "Goblin": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 40,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 40,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Weapons_Low",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 20,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Armor_Low",
+        "definitionKey": null
+      }
+    ]
+  },
+  "MonsterEquipment_L01": {
+    "tCGroupId": "MonsterEquipment",
+    "mainMonsterLevel": 1,
+    "rollCount": 1,
+    "noDropWeight": 100,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 90,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Equipment_Low",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 10,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Accessories",
+        "definitionKey": null
+      }
+    ]
+  },
+  "MonsterEquipment_L30": {
+    "tCGroupId": "MonsterEquipment",
+    "mainMonsterLevel": 30,
+    "rollCount": 1,
+    "noDropWeight": 50,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 30,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Equipment_Low",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 60,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Equipment_Mid",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 10,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Accessories",
+        "definitionKey": null
+      }
+    ]
+  },
+  "MonsterEquipment_L60": {
+    "tCGroupId": "MonsterEquipment",
+    "mainMonsterLevel": 60,
+    "rollCount": 1,
+    "noDropWeight": 30,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 35,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Equipment_Mid",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 55,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Equipment_High",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 10,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Accessories",
+        "definitionKey": null
+      }
+    ]
+  },
+  "NormalMonster": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 100,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 90,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Equipment_Low",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 10,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "DropTable",
+        "dropRowName": "Accessories",
+        "definitionKey": null
+      }
+    ]
+  },
+  "OneHandedAxe_High": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      }
+    ]
+  },
+  "OneHandedAxe_Low": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      }
+    ]
+  },
+  "OneHandedAxe_Mid": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      }
+    ]
+  },
+  "OneHandedMace_High": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      }
+    ]
+  },
+  "OneHandedMace_Low": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      }
+    ]
+  },
+  "OneHandedMace_Mid": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      }
+    ]
+  },
+  "OneHandedSword_High": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      }
+    ]
+  },
+  "OneHandedSword_Low": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      }
+    ]
+  },
+  "OneHandedSword_Mid": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      },
+      {
+        "itemDefinition": "None",
+        "weight": 1,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": null
+      }
+    ]
+  },
+  "Test_NoDrop": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 100,
+    "entries": []
+  },
+  "Test_WeaponGuaranteed": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Weapon/TwoHandedSword/DA_TwoHandedSword_1.DA_TwoHandedSword_1'",
+        "weight": 100,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "GreaSword_1"
+      }
+    ]
+  },
+  "TrainingMonster": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 40,
+    "entries": [
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_1.DA_Helmet_1'",
+        "weight": 30,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Helmet_1"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Weapon/TwoHandedSword/DA_TwoHandedSword_1.DA_TwoHandedSword_1'",
+        "weight": 20,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "GreaSword_1"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Ring/DA_Ring_1.DA_Ring_1'",
+        "weight": 10,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Ring_1"
+      }
+    ]
+  },
+  "Weapons_High": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Weapon/TwoHandedSword/DA_TwoHandedSword_1_Elite.DA_TwoHandedSword_1_Elite'",
+        "weight": 70,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "GreatSword_1_Elite"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Weapon/Crossbow/DA_Crossbow_1_Elite.DA_Crossbow_1_Elite'",
+        "weight": 30,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Crossbow_1_Elite"
+      }
+    ]
+  },
+  "Weapons_Low": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Weapon/TwoHandedSword/DA_TwoHandedSword_1.DA_TwoHandedSword_1'",
+        "weight": 70,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "GreaSword_1"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Weapon/Crossbow/DA_Crossbow_1.DA_Crossbow_1'",
+        "weight": 30,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Crossbow_1"
+      }
+    ]
+  },
+  "Weapons_Mid": {
+    "tCGroupId": "None",
+    "mainMonsterLevel": 0,
+    "rollCount": 1,
+    "noDropWeight": 0,
+    "entries": [
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Weapon/TwoHandedSword/DA_TwoHandedSword_1_Exceptional.DA_TwoHandedSword_1_Exceptional'",
+        "weight": 70,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "GreatSword_1_Exceptional"
+      },
+      {
+        "itemDefinition": "/Game/InGame/Datas/PDA/Item/PDA_EquipmentDefinition.PDA_EquipmentDefinition_C'/Game/InGame/Datas/PDA/Item/Weapon/Crossbow/DA_Crossbow_1_Exceptional.DA_Crossbow_1_Exceptional'",
+        "weight": 30,
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "entryType": "Item",
+        "dropRowName": "None",
+        "definitionKey": "Crossbow_1_Exceptional"
+      }
+    ]
+  }
+}

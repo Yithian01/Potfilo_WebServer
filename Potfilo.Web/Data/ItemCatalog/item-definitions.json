@@ -1,0 +1,4787 @@
+[
+  {
+    "definitionKey": "Armor_1",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_1.DA_Armor_1",
+    "baseRowKey": "Armor_1_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_1.Armor_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_1_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_1_Elite.DA_Armor_1_Elite",
+    "baseRowKey": "Armor_1_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_1.Armor_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_1_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_1_Exceptional.DA_Armor_1_Exceptional",
+    "baseRowKey": "Armor_1_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_1.Armor_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_2",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_2.DA_Armor_2",
+    "baseRowKey": "Armor_2_Normal",
+    "requiredLevel": 2,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_2.Armor_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_2_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_2_Elite.DA_Armor_2_Elite",
+    "baseRowKey": "Armor_2_Elite",
+    "requiredLevel": 52,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_2.Armor_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_2_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_2_Exceptional.DA_Armor_2_Exceptional",
+    "baseRowKey": "Armor_2_Exceptional",
+    "requiredLevel": 27,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_2.Armor_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_3",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_3.DA_Armor_3",
+    "baseRowKey": "Armor_3_Normal",
+    "requiredLevel": 5,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_3.Armor_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_3_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_3_Elite.DA_Armor_3_Elite",
+    "baseRowKey": "Armor_3_Elite",
+    "requiredLevel": 55,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_3.Armor_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_3_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_3_Exceptional.DA_Armor_3_Exceptional",
+    "baseRowKey": "Armor_3_Exceptional",
+    "requiredLevel": 30,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_3.Armor_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_4",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_4.DA_Armor_4",
+    "baseRowKey": "Armor_4_Normal",
+    "requiredLevel": 8,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_4.Armor_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_4_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_4_Elite.DA_Armor_4_Elite",
+    "baseRowKey": "Armor_4_Elite",
+    "requiredLevel": 58,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_4.Armor_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_4_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_4_Exceptional.DA_Armor_4_Exceptional",
+    "baseRowKey": "Armor_4_Exceptional",
+    "requiredLevel": 33,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_4.Armor_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_5",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_5.DA_Armor_5",
+    "baseRowKey": "Armor_5_Normal",
+    "requiredLevel": 11,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_5.Armor_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_5_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_5_Elite.DA_Armor_5_Elite",
+    "baseRowKey": "Armor_5_Elite",
+    "requiredLevel": 61,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_5.Armor_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_5_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_5_Exceptional.DA_Armor_5_Exceptional",
+    "baseRowKey": "Armor_5_Exceptional",
+    "requiredLevel": 36,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_5.Armor_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_6",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_6.DA_Armor_6",
+    "baseRowKey": "Armor_6_Normal",
+    "requiredLevel": 14,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_6.Armor_6",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_6_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_6_Elite.DA_Armor_6_Elite",
+    "baseRowKey": "Armor_6_Elite",
+    "requiredLevel": 64,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_6.Armor_6",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_6_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_6_Exceptional.DA_Armor_6_Exceptional",
+    "baseRowKey": "Armor_6_Exceptional",
+    "requiredLevel": 39,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_6.Armor_6",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_7",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_7.DA_Armor_7",
+    "baseRowKey": "Armor_7_Normal",
+    "requiredLevel": 17,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_7.Armor_7",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_7_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_7_Elite.DA_Armor_7_Elite",
+    "baseRowKey": "Armor_7_Elite",
+    "requiredLevel": 67,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_7.Armor_7",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_7_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_7_Exceptional.DA_Armor_7_Exceptional",
+    "baseRowKey": "Armor_7_Exceptional",
+    "requiredLevel": 42,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_7.Armor_7",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_8",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_8.DA_Armor_8",
+    "baseRowKey": "Armor_8_Normal",
+    "requiredLevel": 20,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_8.Armor_8",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_8_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_8_Elite.DA_Armor_8_Elite",
+    "baseRowKey": "Armor_8_Elite",
+    "requiredLevel": 70,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_8.Armor_8",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_8_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_8_Exceptional.DA_Armor_8_Exceptional",
+    "baseRowKey": "Armor_8_Exceptional",
+    "requiredLevel": 45,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_8.Armor_8",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_9",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_9.DA_Armor_9",
+    "baseRowKey": "Armor_9_Normal",
+    "requiredLevel": 23,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_9.Armor_9",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_9_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_9_Elite.DA_Armor_9_Elite",
+    "baseRowKey": "Armor_9_Elite",
+    "requiredLevel": 73,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_9.Armor_9",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Armor_9_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Armor/DA_Armor_9_Exceptional.DA_Armor_9_Exceptional",
+    "baseRowKey": "Armor_9_Exceptional",
+    "requiredLevel": 48,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 3,
+    "slotKeys": [
+      "armor"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Armor",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Armor",
+    "itemIcon": "/Game/Assets/Item/Armor/Armor_9.Armor_9",
+    "worldItemStaticMesh": "/Game/Assets/Item/Armor/SM/SM_Armor_11.SM_Armor_11",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Belt_1",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Belt/DA_Belt_1.DA_Belt_1",
+    "baseRowKey": "Belt_1_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 1,
+    "slotKeys": [
+      "belt"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Belt",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Belt",
+    "itemIcon": null,
+    "worldItemStaticMesh": null,
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Belt_1_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Belt/DA_Belt_1_Elite.DA_Belt_1_Elite",
+    "baseRowKey": "Belt_1_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 1,
+    "slotKeys": [
+      "belt"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Belt",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Belt",
+    "itemIcon": null,
+    "worldItemStaticMesh": null,
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Belt_1_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Belt/DA_Belt_1_Exceptional.DA_Belt_1_Exceptional",
+    "baseRowKey": "Belt_1_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 1,
+    "slotKeys": [
+      "belt"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Belt",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Belt",
+    "itemIcon": null,
+    "worldItemStaticMesh": null,
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Boots_1",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Boots/DA_Boots_1.DA_Boots_1",
+    "baseRowKey": "Boots_1_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "boots"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Boots",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Boots",
+    "itemIcon": "/Game/Assets/Item/Boots/Boots_1.Boots_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Boots/SM/SM_Boots_4.SM_Boots_4",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Boots_1_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Boots/DA_Boots_1_Elite.DA_Boots_1_Elite",
+    "baseRowKey": "Boots_1_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "boots"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Boots",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Boots",
+    "itemIcon": "/Game/Assets/Item/Boots/Boots_1.Boots_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Boots/SM/SM_Boots_4.SM_Boots_4",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Boots_1_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Boots/DA_Boots_1_Exceptional.DA_Boots_1_Exceptional",
+    "baseRowKey": "Boots_1_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "boots"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Boots",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Boots",
+    "itemIcon": "/Game/Assets/Item/Boots/Boots_1.Boots_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Boots/SM/SM_Boots_4.SM_Boots_4",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Boots_2",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Boots/DA_Boots_2.DA_Boots_2",
+    "baseRowKey": "Boots_2_Normal",
+    "requiredLevel": 2,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "boots"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Boots",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Boots",
+    "itemIcon": "/Game/Assets/Item/Boots/Boots_2.Boots_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Boots/SM/SM_Boots_4.SM_Boots_4",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Boots_2_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Boots/DA_Boots_2_Elite.DA_Boots_2_Elite",
+    "baseRowKey": "Boots_2_Elite",
+    "requiredLevel": 52,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "boots"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Boots",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Boots",
+    "itemIcon": "/Game/Assets/Item/Boots/Boots_2.Boots_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Boots/SM/SM_Boots_4.SM_Boots_4",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Boots_2_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Boots/DA_Boots_2_Exceptional.DA_Boots_2_Exceptional",
+    "baseRowKey": "Boots_2_Exceptional",
+    "requiredLevel": 27,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "boots"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Boots",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Boots",
+    "itemIcon": "/Game/Assets/Item/Boots/Boots_2.Boots_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Boots/SM/SM_Boots_4.SM_Boots_4",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Crossbow_1",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/Crossbow/DA_Crossbow_1.DA_Crossbow_1",
+    "baseRowKey": "Crossbow_1_Normal",
+    "requiredLevel": 0,
+    "twoHanded": true,
+    "gridWidth": 2,
+    "gridHeight": 4,
+    "slotKeys": [
+      "right_weapon"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/Crossbow/Crossbow_1.Crossbow_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Crossbow/SM/SM_Crossbow_1.SM_Crossbow_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "Crossbow_1_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/Crossbow/DA_Crossbow_1_Elite.DA_Crossbow_1_Elite",
+    "baseRowKey": "Crossbow_1_Elite",
+    "requiredLevel": 50,
+    "twoHanded": true,
+    "gridWidth": 2,
+    "gridHeight": 4,
+    "slotKeys": [
+      "right_weapon"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/Crossbow/Crossbow_1.Crossbow_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Crossbow/SM/SM_Crossbow_1.SM_Crossbow_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "Crossbow_1_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/Crossbow/DA_Crossbow_1_Exceptional.DA_Crossbow_1_Exceptional",
+    "baseRowKey": "Crossbow_1_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": true,
+    "gridWidth": 2,
+    "gridHeight": 4,
+    "slotKeys": [
+      "right_weapon"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/Crossbow/Crossbow_1.Crossbow_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Crossbow/SM/SM_Crossbow_1.SM_Crossbow_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "Crossbow_2",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/Crossbow/DA_Crossbow_2.DA_Crossbow_2",
+    "baseRowKey": "Crossbow_2_Normal",
+    "requiredLevel": 2,
+    "twoHanded": true,
+    "gridWidth": 2,
+    "gridHeight": 4,
+    "slotKeys": [
+      "right_weapon"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/Crossbow/Crossbow_2.Crossbow_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Crossbow/SM/SM_Crossbow_1.SM_Crossbow_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "Crossbow_2_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/Crossbow/DA_Crossbow_2_Elite.DA_Crossbow_2_Elite",
+    "baseRowKey": "Crossbow_2_Elite",
+    "requiredLevel": 52,
+    "twoHanded": true,
+    "gridWidth": 2,
+    "gridHeight": 4,
+    "slotKeys": [
+      "right_weapon"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/Crossbow/Crossbow_2.Crossbow_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Crossbow/SM/SM_Crossbow_1.SM_Crossbow_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "Crossbow_2_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/Crossbow/DA_Crossbow_2_Exceptional.DA_Crossbow_2_Exceptional",
+    "baseRowKey": "Crossbow_2_Exceptional",
+    "requiredLevel": 27,
+    "twoHanded": true,
+    "gridWidth": 2,
+    "gridHeight": 4,
+    "slotKeys": [
+      "right_weapon"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/Crossbow/Crossbow_2.Crossbow_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Crossbow/SM/SM_Crossbow_1.SM_Crossbow_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "Gloves_1",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Gloves/DA_Gloves_1.DA_Gloves_1",
+    "baseRowKey": "Gloves_1_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "gloves"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Gloves",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Gloves",
+    "itemIcon": "/Game/Assets/Item/Gloves/Gloves_1.Gloves_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Gloves/SM/SM_Gloves_1.SM_Gloves_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Gloves_1_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Gloves/DA_Gloves_1_Elite.DA_Gloves_1_Elite",
+    "baseRowKey": "Gloves_1_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "gloves"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Gloves",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Gloves",
+    "itemIcon": "/Game/Assets/Item/Gloves/Gloves_1.Gloves_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Gloves/SM/SM_Gloves_1.SM_Gloves_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Gloves_1_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Gloves/DA_Gloves_1_Exceptional.DA_Gloves_1_Exceptional",
+    "baseRowKey": "Gloves_1_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "gloves"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Gloves",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Gloves",
+    "itemIcon": "/Game/Assets/Item/Gloves/Gloves_1.Gloves_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Gloves/SM/SM_Gloves_1.SM_Gloves_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Gloves_2",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Gloves/DA_Gloves_2.DA_Gloves_2",
+    "baseRowKey": "Gloves_2_Normal",
+    "requiredLevel": 2,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "gloves"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Gloves",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Gloves",
+    "itemIcon": "/Game/Assets/Item/Gloves/Gloves_2.Gloves_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Gloves/SM/SM_Gloves_1.SM_Gloves_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Gloves_2_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Gloves/DA_Gloves_2_Elite.DA_Gloves_2_Elite",
+    "baseRowKey": "Gloves_2_Elite",
+    "requiredLevel": 52,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "gloves"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Gloves",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Gloves",
+    "itemIcon": "/Game/Assets/Item/Gloves/Gloves_2.Gloves_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Gloves/SM/SM_Gloves_1.SM_Gloves_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Gloves_2_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Gloves/DA_Gloves_2_Exceptional.DA_Gloves_2_Exceptional",
+    "baseRowKey": "Gloves_2_Exceptional",
+    "requiredLevel": 27,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "gloves"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Gloves",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Gloves",
+    "itemIcon": "/Game/Assets/Item/Gloves/Gloves_2.Gloves_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Gloves/SM/SM_Gloves_1.SM_Gloves_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "GreaSword_1",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/TwoHandedSword/DA_TwoHandedSword_1.DA_TwoHandedSword_1",
+    "baseRowKey": "GreatSword_1_Normal",
+    "requiredLevel": 0,
+    "twoHanded": true,
+    "gridWidth": 2,
+    "gridHeight": 4,
+    "slotKeys": [
+      "right_weapon"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/TwoHandedSword/TwoHandedSword_1.TwoHandedSword_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/TwoHandedSword/SM/SM_TwoHandedSword_5.SM_TwoHandedSword_5",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_TwoHandedSword.DA_TwoHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Weapons/TwoHandedSword/Models/Mesh/SM_Longsword.SM_Longsword",
+    "equipmentRightSocketName": "TwoHandedSword",
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "GreaSword_2",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/TwoHandedSword/DA_TwoHandedSword_2.DA_TwoHandedSword_2",
+    "baseRowKey": "GreatSword_2_Normal",
+    "requiredLevel": 2,
+    "twoHanded": true,
+    "gridWidth": 2,
+    "gridHeight": 4,
+    "slotKeys": [
+      "right_weapon"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/TwoHandedSword/TwoHandedSword_2.TwoHandedSword_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/TwoHandedSword/SM/SM_TwoHandedSword_5.SM_TwoHandedSword_5",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_TwoHandedSword.DA_TwoHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Weapons/TwoHandedSword/Models/Mesh/SM_Longsword.SM_Longsword",
+    "equipmentRightSocketName": "TwoHandedSword",
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "GreatSword_1_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/TwoHandedSword/DA_TwoHandedSword_1_Elite.DA_TwoHandedSword_1_Elite",
+    "baseRowKey": "GreatSword_1_Elite",
+    "requiredLevel": 50,
+    "twoHanded": true,
+    "gridWidth": 2,
+    "gridHeight": 4,
+    "slotKeys": [
+      "right_weapon"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/TwoHandedSword/TwoHandedSword_1.TwoHandedSword_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/TwoHandedSword/SM/SM_TwoHandedSword_5.SM_TwoHandedSword_5",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_TwoHandedSword.DA_TwoHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Weapons/TwoHandedSword/Models/Mesh/SM_Longsword.SM_Longsword",
+    "equipmentRightSocketName": "TwoHandedSword",
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "GreatSword_1_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/TwoHandedSword/DA_TwoHandedSword_1_Exceptional.DA_TwoHandedSword_1_Exceptional",
+    "baseRowKey": "GreatSword_1_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": true,
+    "gridWidth": 2,
+    "gridHeight": 4,
+    "slotKeys": [
+      "right_weapon"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/TwoHandedSword/TwoHandedSword_1.TwoHandedSword_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/TwoHandedSword/SM/SM_TwoHandedSword_5.SM_TwoHandedSword_5",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_TwoHandedSword.DA_TwoHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Weapons/TwoHandedSword/Models/Mesh/SM_Longsword.SM_Longsword",
+    "equipmentRightSocketName": "TwoHandedSword",
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "GreatSword_2_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/TwoHandedSword/DA_TwoHandedSword_2_Elite.DA_TwoHandedSword_2_Elite",
+    "baseRowKey": "GreatSword_2_Elite",
+    "requiredLevel": 52,
+    "twoHanded": true,
+    "gridWidth": 2,
+    "gridHeight": 4,
+    "slotKeys": [
+      "right_weapon"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/TwoHandedSword/TwoHandedSword_2.TwoHandedSword_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/TwoHandedSword/SM/SM_TwoHandedSword_5.SM_TwoHandedSword_5",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_TwoHandedSword.DA_TwoHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Weapons/TwoHandedSword/Models/Mesh/SM_Longsword.SM_Longsword",
+    "equipmentRightSocketName": "TwoHandedSword",
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "GreatSword_2_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/TwoHandedSword/DA_TwoHandedSword_2_Exceptional.DA_TwoHandedSword_2_Exceptional",
+    "baseRowKey": "GreatSword_2_Exceptional",
+    "requiredLevel": 27,
+    "twoHanded": true,
+    "gridWidth": 2,
+    "gridHeight": 4,
+    "slotKeys": [
+      "right_weapon"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/TwoHandedSword/TwoHandedSword_2.TwoHandedSword_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/TwoHandedSword/SM/SM_TwoHandedSword_5.SM_TwoHandedSword_5",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_TwoHandedSword.DA_TwoHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Weapons/TwoHandedSword/Models/Mesh/SM_Longsword.SM_Longsword",
+    "equipmentRightSocketName": "TwoHandedSword",
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_1",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_1.DA_Helmet_1",
+    "baseRowKey": "Helmet_1_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "가죽 모자",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_1.Helmet_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_1_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_1_Elite.DA_Helmet_1_Elite",
+    "baseRowKey": "Helmet_1_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "가죽 모자",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_1.Helmet_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_1_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_1_Exceptional.DA_Helmet_1_Exceptional",
+    "baseRowKey": "Helmet_1_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "가죽 모자",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_1.Helmet_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_2",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_2.DA_Helmet_2",
+    "baseRowKey": "Helmet_2_Normal",
+    "requiredLevel": 2,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "셀릿",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_2.Helmet_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_2_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_2_Elite.DA_Helmet_2_Elite",
+    "baseRowKey": "Helmet_2_Elite",
+    "requiredLevel": 52,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "셀릿",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_2.Helmet_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_2_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_2_Exceptional.DA_Helmet_2_Exceptional",
+    "baseRowKey": "Helmet_2_Exceptional",
+    "requiredLevel": 27,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "셀릿",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_2.Helmet_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_3",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_3.DA_Helmet_3",
+    "baseRowKey": "Helmet_3_Normal",
+    "requiredLevel": 5,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "강철 헬름",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_3.Helmet_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_3_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_3_Elite.DA_Helmet_3_Elite",
+    "baseRowKey": "Helmet_3_Elite",
+    "requiredLevel": 55,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "강철 헬름",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_3.Helmet_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_3_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_3_Exceptional.DA_Helmet_3_Exceptional",
+    "baseRowKey": "Helmet_3_Exceptional",
+    "requiredLevel": 30,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "강철 헬름",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_3.Helmet_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_4",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_4.DA_Helmet_4",
+    "baseRowKey": "Helmet_4_Normal",
+    "requiredLevel": 8,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "강철 투구",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_4.Helmet_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_4_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_4_Elite.DA_Helmet_4_Elite",
+    "baseRowKey": "Helmet_4_Elite",
+    "requiredLevel": 58,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "강철 투구",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_4.Helmet_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_4_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_4_Exceptional.DA_Helmet_4_Exceptional",
+    "baseRowKey": "Helmet_4_Exceptional",
+    "requiredLevel": 33,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "강철 투구",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_4.Helmet_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_5",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_5.DA_Helmet_5",
+    "baseRowKey": "Helmet_5_Normal",
+    "requiredLevel": 11,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "황금가면",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_5.Helmet_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_5_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_5_Elite.DA_Helmet_5_Elite",
+    "baseRowKey": "Helmet_5_Elite",
+    "requiredLevel": 61,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "황금가면",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_5.Helmet_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_5_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_5_Exceptional.DA_Helmet_5_Exceptional",
+    "baseRowKey": "Helmet_5_Exceptional",
+    "requiredLevel": 36,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "황금가면",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_5.Helmet_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_6",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_6.DA_Helmet_6",
+    "baseRowKey": "Helmet_6_Normal",
+    "requiredLevel": 14,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "해골 투구",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_6.Helmet_6",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_6_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_6_Elite.DA_Helmet_6_Elite",
+    "baseRowKey": "Helmet_6_Elite",
+    "requiredLevel": 64,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "해골 투구",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_6.Helmet_6",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_6_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_6_Exceptional.DA_Helmet_6_Exceptional",
+    "baseRowKey": "Helmet_6_Exceptional",
+    "requiredLevel": 39,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "해골 투구",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_6.Helmet_6",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_7",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_7.DA_Helmet_7",
+    "baseRowKey": "Helmet_7_Normal",
+    "requiredLevel": 17,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "야만인 투구",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_7.Helmet_7",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_7_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_7_Elite.DA_Helmet_7_Elite",
+    "baseRowKey": "Helmet_7_Elite",
+    "requiredLevel": 67,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "야만인 투구",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_7.Helmet_7",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_7_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_7_Exceptional.DA_Helmet_7_Exceptional",
+    "baseRowKey": "Helmet_7_Exceptional",
+    "requiredLevel": 42,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "야만인 투구",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_7.Helmet_7",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_8",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_8.DA_Helmet_8",
+    "baseRowKey": "Helmet_8_Normal",
+    "requiredLevel": 20,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "왕관 투구",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_8.Helmet_8",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_8_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_8_Elite.DA_Helmet_8_Elite",
+    "baseRowKey": "Helmet_8_Elite",
+    "requiredLevel": 70,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "왕관 투구",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_8.Helmet_8",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Helmet_8_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Helmet/DA_Helmet_8_Exceptional.DA_Helmet_8_Exceptional",
+    "baseRowKey": "Helmet_8_Exceptional",
+    "requiredLevel": 45,
+    "twoHanded": false,
+    "gridWidth": 2,
+    "gridHeight": 2,
+    "slotKeys": [
+      "helmet"
+    ],
+    "itemName": "왕관 투구",
+    "description": "",
+    "itemType": "Helmet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Helmet",
+    "itemIcon": "/Game/Assets/Item/Helmet/Helmet_8.Helmet_8",
+    "worldItemStaticMesh": "/Game/Assets/Item/Helmet/SM/SM_Helmet_2.SM_Helmet_2",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Neckless_1",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Amulet/DA_Amulet_1.DA_Amulet_1",
+    "baseRowKey": "Amulet_1",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 1,
+    "slotKeys": [
+      "amulet"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Amulet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 3,
+      "y": 3,
+      "z": 3
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Amulet",
+    "itemIcon": "/Game/Assets/Item/Neckless/Amulet_1.Amulet_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Neckless/SM/SM_Amulet_1.SM_Amulet_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Neckless_2",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Amulet/DA_Amulet_2.DA_Amulet_2",
+    "baseRowKey": "Amulet_2",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 1,
+    "slotKeys": [
+      "amulet"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Amulet",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 3,
+      "y": 3,
+      "z": 3
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Amulet",
+    "itemIcon": "/Game/Assets/Item/Neckless/Amulet_2.Amulet_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Neckless/SM/SM_Amulet_1.SM_Amulet_1",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "OneHandedAxe_1",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_1.DA_OneHandedAxe_1",
+    "baseRowKey": "OneHandedAxe_1_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 1 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_1.OneHandedAxe_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_1_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_1_Elite.DA_OneHandedAxe_1_Elite",
+    "baseRowKey": "OneHandedAxe_1_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 1 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_1.OneHandedAxe_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_1_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_1_Exceptional.DA_OneHandedAxe_1_Exceptional",
+    "baseRowKey": "OneHandedAxe_1_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 1 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_1.OneHandedAxe_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_2",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_2.DA_OneHandedAxe_2",
+    "baseRowKey": "OneHandedAxe_2_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 2 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_2.OneHandedAxe_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_2_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_2_Elite.DA_OneHandedAxe_2_Elite",
+    "baseRowKey": "OneHandedAxe_2_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 2 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_2.OneHandedAxe_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_2_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_2_Exceptional.DA_OneHandedAxe_2_Exceptional",
+    "baseRowKey": "OneHandedAxe_2_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 2 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_2.OneHandedAxe_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_3",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_3.DA_OneHandedAxe_3",
+    "baseRowKey": "OneHandedAxe_3_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 3 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_3.OneHandedAxe_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_3_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_3_Elite.DA_OneHandedAxe_3_Elite",
+    "baseRowKey": "OneHandedAxe_3_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 3 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_3.OneHandedAxe_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_3_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_3_Exceptional.DA_OneHandedAxe_3_Exceptional",
+    "baseRowKey": "OneHandedAxe_3_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 3 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_3.OneHandedAxe_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_4",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_4.DA_OneHandedAxe_4",
+    "baseRowKey": "OneHandedAxe_4_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 4 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_4.OneHandedAxe_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_4_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_4_Elite.DA_OneHandedAxe_4_Elite",
+    "baseRowKey": "OneHandedAxe_4_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 4 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_4.OneHandedAxe_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_4_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_4_Exceptional.DA_OneHandedAxe_4_Exceptional",
+    "baseRowKey": "OneHandedAxe_4_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 4 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_4.OneHandedAxe_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_5",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_5.DA_OneHandedAxe_5",
+    "baseRowKey": "OneHandedAxe_5_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 5 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_5.OneHandedAxe_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_5_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_5_Elite.DA_OneHandedAxe_5_Elite",
+    "baseRowKey": "OneHandedAxe_5_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 5 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_5.OneHandedAxe_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedAxe_5_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OnHandedAxe/DA_OneHandedAxe_5_Exceptional.DA_OneHandedAxe_5_Exceptional",
+    "baseRowKey": "OneHandedAxe_5_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도끼 5 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OnHandedAxe/OneHandedAxe_5.OneHandedAxe_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe",
+    "equipmentStaticMesh": "/Game/Assets/Item/OnHandedAxe/SM/SM_OneHandAxe.SM_OneHandAxe",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_1",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_1.DA_OneHandedMace_1",
+    "baseRowKey": "OneHandedMace_1_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 1 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_1.OneHandedMace_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_1_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_1_Elite.DA_OneHandedMace_1_Elite",
+    "baseRowKey": "OneHandedMace_1_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 1 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_1.OneHandedMace_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_1_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_1_Exceptional.DA_OneHandedMace_1_Exceptional",
+    "baseRowKey": "OneHandedMace_1_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 1 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_1.OneHandedMace_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_2",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_2.DA_OneHandedMace_2",
+    "baseRowKey": "OneHandedMace_2_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 2 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_2.OneHandedMace_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_2_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_2_Elite.DA_OneHandedMace_2_Elite",
+    "baseRowKey": "OneHandedMace_2_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 2 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_2.OneHandedMace_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_2_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_2_Exceptional.DA_OneHandedMace_2_Exceptional",
+    "baseRowKey": "OneHandedMace_2_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 2 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_2.OneHandedMace_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_3",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_3.DA_OneHandedMace_3",
+    "baseRowKey": "OneHandedMace_3_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 3 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_3.OneHandedMace_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_3_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_3_Elite.DA_OneHandedMace_3_Elite",
+    "baseRowKey": "OneHandedMace_3_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 3 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_3.OneHandedMace_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_3_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_3_Exceptional.DA_OneHandedMace_3_Exceptional",
+    "baseRowKey": "OneHandedMace_3_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 3 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_3.OneHandedMace_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_4",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_4.DA_OneHandedMace_4",
+    "baseRowKey": "OneHandedMace_4_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 4 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_4.OneHandedMace_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_4_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_4_Elite.DA_OneHandedMace_4_Elite",
+    "baseRowKey": "OneHandedMace_4_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 4 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_4.OneHandedMace_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_4_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_4_Exceptional.DA_OneHandedMace_4_Exceptional",
+    "baseRowKey": "OneHandedMace_4_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 4 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_4.OneHandedMace_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_5",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_5.DA_OneHandedMace_5",
+    "baseRowKey": "OneHandedMace_5_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 5 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_5.OneHandedMace_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_5_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_5_Elite.DA_OneHandedMace_5_Elite",
+    "baseRowKey": "OneHandedMace_5_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 5 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_5.OneHandedMace_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_5_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_5_Exceptional.DA_OneHandedMace_5_Exceptional",
+    "baseRowKey": "OneHandedMace_5_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 5 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_5.OneHandedMace_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_6",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_6.DA_OneHandedMace_6",
+    "baseRowKey": "OneHandedMace_6_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 6 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_6.OneHandedMace_6",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_6_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_6_Elite.DA_OneHandedMace_6_Elite",
+    "baseRowKey": "OneHandedMace_6_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 6 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_6.OneHandedMace_6",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedMace_6_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedMace/DA_OneHandedMace_6_Exceptional.DA_OneHandedMace_6_Exceptional",
+    "baseRowKey": "OneHandedMace_6_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 메이스 6 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedMace/OneHandedMace_6.OneHandedMace_6",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedMace/SM/SM_OneHandedHammer.SM_OneHandedHammer",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_1",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_1.DA_OneHandedSword_1",
+    "baseRowKey": "OneHandedSword_1_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 1 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_1.OneHandedSword_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_1_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_1_Elite.DA_OneHandedSword_1_Elite",
+    "baseRowKey": "OneHandedSword_1_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 1 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_1.OneHandedSword_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_1_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_1_Exceptional.DA_OneHandedSword_1_Exceptional",
+    "baseRowKey": "OneHandedSword_1_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 1 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_1.OneHandedSword_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_2",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_2.DA_OneHandedSword_2",
+    "baseRowKey": "OneHandedSword_2_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 2 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_2.OneHandedSword_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_2_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_2_Elite.DA_OneHandedSword_2_Elite",
+    "baseRowKey": "OneHandedSword_2_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 2 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_2.OneHandedSword_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_2_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_2_Exceptional.DA_OneHandedSword_2_Exceptional",
+    "baseRowKey": "OneHandedSword_2_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 2 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_2.OneHandedSword_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_3",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_3.DA_OneHandedSword_3",
+    "baseRowKey": "OneHandedSword_3_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 3 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_3.OneHandedSword_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_3_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_3_Elite.DA_OneHandedSword_3_Elite",
+    "baseRowKey": "OneHandedSword_3_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 3 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_3.OneHandedSword_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_3_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_3_Exceptional.DA_OneHandedSword_3_Exceptional",
+    "baseRowKey": "OneHandedSword_3_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 3 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_3.OneHandedSword_3",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_4",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_4.DA_OneHandedSword_4",
+    "baseRowKey": "OneHandedSword_4_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 4 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_4.OneHandedSword_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_4_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_4_Elite.DA_OneHandedSword_4_Elite",
+    "baseRowKey": "OneHandedSword_4_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 4 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_4.OneHandedSword_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_4_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_4_Exceptional.DA_OneHandedSword_4_Exceptional",
+    "baseRowKey": "OneHandedSword_4_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 4 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_4.OneHandedSword_4",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_5",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_5.DA_OneHandedSword_5",
+    "baseRowKey": "OneHandedSword_5_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 5 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_5.OneHandedSword_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_5_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_5_Elite.DA_OneHandedSword_5_Elite",
+    "baseRowKey": "OneHandedSword_5_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 5 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_5.OneHandedSword_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_5_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_5_Exceptional.DA_OneHandedSword_5_Exceptional",
+    "baseRowKey": "OneHandedSword_5_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 5 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_5.OneHandedSword_5",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_6",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_6.DA_OneHandedSword_6",
+    "baseRowKey": "OneHandedSword_6_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 6 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_6.OneHandedSword_6",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_6_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_6_Elite.DA_OneHandedSword_6_Elite",
+    "baseRowKey": "OneHandedSword_6_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 6 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_6.OneHandedSword_6",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_6_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_6_Exceptional.DA_OneHandedSword_6_Exceptional",
+    "baseRowKey": "OneHandedSword_6_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 6 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_6.OneHandedSword_6",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_7",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_7.DA_OneHandedSword_7",
+    "baseRowKey": "OneHandedSword_7_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 7 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_7.OneHandedSword_7",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_7_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_7_Elite.DA_OneHandedSword_7_Elite",
+    "baseRowKey": "OneHandedSword_7_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 7 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_7.OneHandedSword_7",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_7_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_7_Exceptional.DA_OneHandedSword_7_Exceptional",
+    "baseRowKey": "OneHandedSword_7_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 7 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_7.OneHandedSword_7",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_8",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_8.DA_OneHandedSword_8",
+    "baseRowKey": "OneHandedSword_8_Normal",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 8 (Normal)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_8.OneHandedSword_8",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_8_Elite",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_8_Elite.DA_OneHandedSword_8_Elite",
+    "baseRowKey": "OneHandedSword_8_Elite",
+    "requiredLevel": 50,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 8 (Elite)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_8.OneHandedSword_8",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "OneHandedSword_8_Exceptional",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Weapon/OneHandedSword/DA_OneHandedSword_8_Exceptional.DA_OneHandedSword_8_Exceptional",
+    "baseRowKey": "OneHandedSword_8_Exceptional",
+    "requiredLevel": 25,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 3,
+    "slotKeys": [
+      "left_weapon",
+      "right_weapon"
+    ],
+    "itemName": "한손 도검 8 (Exceptional)",
+    "description": "",
+    "itemType": "Weapon",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 90,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Weapon",
+    "itemIcon": "/Game/Assets/Item/OneHandedSword/OneHandedSword_8.OneHandedSword_8",
+    "worldItemStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "weaponBehavior": "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword",
+    "equipmentStaticMesh": "/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword",
+    "equipmentRightSocketName": "RightOneHandedMelee",
+    "equipmentLeftSocketName": "LeftOneHandedMelee"
+  },
+  {
+    "definitionKey": "Ring_1",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Ring/DA_Ring_1.DA_Ring_1",
+    "baseRowKey": "Ring_1",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 1,
+    "slotKeys": [
+      "left_ring",
+      "right_ring"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Ring",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 5,
+      "y": 5,
+      "z": 5
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Ring",
+    "itemIcon": "/Game/Assets/Item/Ring/Ring_1.Ring_1",
+    "worldItemStaticMesh": "/Game/Assets/Item/Ring/SM/SM_Ring_3.SM_Ring_3",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  },
+  {
+    "definitionKey": "Ring_2",
+    "ueAssetKey": "/Game/InGame/Datas/PDA/Item/Ring/DA_Ring_2.DA_Ring_2",
+    "baseRowKey": "Ring_2",
+    "requiredLevel": 0,
+    "twoHanded": false,
+    "gridWidth": 1,
+    "gridHeight": 1,
+    "slotKeys": [
+      "left_ring",
+      "right_ring"
+    ],
+    "itemName": "",
+    "description": "",
+    "itemType": "Ring",
+    "storageType": "Equipment",
+    "sizeOffset": {
+      "x": 5,
+      "y": 5,
+      "z": 5
+    },
+    "stackable": false,
+    "worldRotationOffset": {
+      "pitch": 0,
+      "yaw": 0,
+      "roll": 0
+    },
+    "equipmentSlot": "Ring",
+    "itemIcon": "/Game/Assets/Item/Ring/Ring_2.Ring_2",
+    "worldItemStaticMesh": "/Game/Assets/Item/Ring/SM/SM_Ring_3.SM_Ring_3",
+    "weaponBehavior": null,
+    "equipmentStaticMesh": null,
+    "equipmentRightSocketName": null,
+    "equipmentLeftSocketName": null
+  }
+]

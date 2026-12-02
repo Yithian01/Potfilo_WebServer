@@ -1,0 +1,1991 @@
+{
+  "Amulet_1": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Amulet_1_DisplayName\", \"목걸이 1\")",
+    "baseItemLevel": 1,
+    "baseStats": [],
+    "requiredLevel": 0
+  },
+  "Amulet_2": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Amulet_2_DisplayName\", \"목걸이 2\")",
+    "baseItemLevel": 1,
+    "baseStats": [],
+    "requiredLevel": 0
+  },
+  "Armor_1_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_1_Elite_DisplayName\", \"갑옷 1 (엘리트)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 200
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "Armor_1_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_1_Exceptional_DisplayName\", \"갑옷 1 (익셉셔널)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 80
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "Armor_1_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_1_Normal_DisplayName\", \"갑옷 1 (노멀)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 20
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "Armor_2_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_2_Elite_DisplayName\", \"갑옷 2 (엘리트)\")",
+    "baseItemLevel": 64,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 280
+      }
+    ],
+    "requiredLevel": 52
+  },
+  "Armor_2_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_2_Exceptional_DisplayName\", \"갑옷 2 (익셉셔널)\")",
+    "baseItemLevel": 34,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 112
+      }
+    ],
+    "requiredLevel": 27
+  },
+  "Armor_2_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_2_Normal_DisplayName\", \"갑옷 2 (노멀)\")",
+    "baseItemLevel": 4,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 28
+      }
+    ],
+    "requiredLevel": 2
+  },
+  "Armor_3_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_3_Elite_DisplayName\", \"갑옷 3 (엘리트)\")",
+    "baseItemLevel": 67,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 360
+      }
+    ],
+    "requiredLevel": 55
+  },
+  "Armor_3_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_3_Exceptional_DisplayName\", \"갑옷 3 (익셉셔널)\")",
+    "baseItemLevel": 37,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 144
+      }
+    ],
+    "requiredLevel": 30
+  },
+  "Armor_3_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_3_Normal_DisplayName\", \"갑옷 3 (노멀)\")",
+    "baseItemLevel": 7,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 36
+      }
+    ],
+    "requiredLevel": 5
+  },
+  "Armor_4_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_4_Elite_DisplayName\", \"갑옷 4 (엘리트)\")",
+    "baseItemLevel": 70,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 440
+      }
+    ],
+    "requiredLevel": 58
+  },
+  "Armor_4_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_4_Exceptional_DisplayName\", \"갑옷 4 (익셉셔널)\")",
+    "baseItemLevel": 40,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 176
+      }
+    ],
+    "requiredLevel": 33
+  },
+  "Armor_4_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_4_Normal_DisplayName\", \"갑옷 4 (노멀)\")",
+    "baseItemLevel": 10,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 44
+      }
+    ],
+    "requiredLevel": 8
+  },
+  "Armor_5_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_5_Elite_DisplayName\", \"갑옷 5 (엘리트)\")",
+    "baseItemLevel": 73,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 520
+      }
+    ],
+    "requiredLevel": 61
+  },
+  "Armor_5_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_5_Exceptional_DisplayName\", \"갑옷 5 (익셉셔널)\")",
+    "baseItemLevel": 43,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 208
+      }
+    ],
+    "requiredLevel": 36
+  },
+  "Armor_5_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_5_Normal_DisplayName\", \"갑옷 5 (노멀)\")",
+    "baseItemLevel": 13,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 52
+      }
+    ],
+    "requiredLevel": 11
+  },
+  "Armor_6_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_6_Elite_DisplayName\", \"갑옷 6 (엘리트)\")",
+    "baseItemLevel": 76,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 600
+      }
+    ],
+    "requiredLevel": 64
+  },
+  "Armor_6_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_6_Exceptional_DisplayName\", \"갑옷 6 (익셉셔널)\")",
+    "baseItemLevel": 46,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 240
+      }
+    ],
+    "requiredLevel": 39
+  },
+  "Armor_6_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_6_Normal_DisplayName\", \"갑옷 6 (노멀)\")",
+    "baseItemLevel": 16,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 60
+      }
+    ],
+    "requiredLevel": 14
+  },
+  "Armor_7_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_7_Elite_DisplayName\", \"갑옷 7 (엘리트)\")",
+    "baseItemLevel": 79,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 680
+      }
+    ],
+    "requiredLevel": 67
+  },
+  "Armor_7_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_7_Exceptional_DisplayName\", \"갑옷 7 (익셉셔널)\")",
+    "baseItemLevel": 49,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 272
+      }
+    ],
+    "requiredLevel": 42
+  },
+  "Armor_7_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_7_Normal_DisplayName\", \"갑옷 7 (노멀)\")",
+    "baseItemLevel": 19,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 68
+      }
+    ],
+    "requiredLevel": 17
+  },
+  "Armor_8_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_8_Elite_DisplayName\", \"갑옷 8 (엘리트)\")",
+    "baseItemLevel": 82,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 760
+      }
+    ],
+    "requiredLevel": 70
+  },
+  "Armor_8_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_8_Exceptional_DisplayName\", \"갑옷 8 (익셉셔널)\")",
+    "baseItemLevel": 52,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 304
+      }
+    ],
+    "requiredLevel": 45
+  },
+  "Armor_8_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_8_Normal_DisplayName\", \"갑옷 8 (노멀)\")",
+    "baseItemLevel": 22,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 76
+      }
+    ],
+    "requiredLevel": 20
+  },
+  "Armor_9_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_9_Elite_DisplayName\", \"갑옷 9 (엘리트)\")",
+    "baseItemLevel": 85,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 840
+      }
+    ],
+    "requiredLevel": 73
+  },
+  "Armor_9_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_9_Exceptional_DisplayName\", \"갑옷 9 (익셉셔널)\")",
+    "baseItemLevel": 55,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 336
+      }
+    ],
+    "requiredLevel": 48
+  },
+  "Armor_9_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Armor_9_Normal_DisplayName\", \"갑옷 9 (노멀)\")",
+    "baseItemLevel": 25,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 84
+      }
+    ],
+    "requiredLevel": 23
+  },
+  "Belt_1_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Belt_1_Elite_DisplayName\", \"허리띠 1 (엘리트)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 40
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "Belt_1_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Belt_1_Exceptional_DisplayName\", \"허리띠 1 (익셉셔널)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 16
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "Belt_1_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Belt_1_Normal_DisplayName\", \"허리띠 1 (노멀)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 4
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "Boots_1_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Boots_1_Elite_DisplayName\", \"장화 1 (엘리트)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 50
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "Boots_1_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Boots_1_Exceptional_DisplayName\", \"장화 1 (익셉셔널)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 20
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "Boots_1_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Boots_1_Normal_DisplayName\", \"장화 1 (노멀)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 5
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "Boots_2_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Boots_2_Elite_DisplayName\", \"장화 2 (엘리트)\")",
+    "baseItemLevel": 64,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 80
+      }
+    ],
+    "requiredLevel": 52
+  },
+  "Boots_2_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Boots_2_Exceptional_DisplayName\", \"장화 2 (익셉셔널)\")",
+    "baseItemLevel": 34,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 32
+      }
+    ],
+    "requiredLevel": 27
+  },
+  "Boots_2_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Boots_2_Normal_DisplayName\", \"장화 2 (노멀)\")",
+    "baseItemLevel": 4,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 8
+      }
+    ],
+    "requiredLevel": 2
+  },
+  "Crossbow_1_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Crossbow_1_Elite_DisplayName\", \"쇠뇌 1 (엘리트)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 112
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.1
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "Crossbow_1_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Crossbow_1_Exceptional_DisplayName\", \"쇠뇌 1 (익셉셔널)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 48
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.1
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "Crossbow_1_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Crossbow_1_Normal_DisplayName\", \"쇠뇌 1 (노멀)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 16
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.1
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "Crossbow_2_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Crossbow_2_Elite_DisplayName\", \"쇠뇌 2 (엘리트)\")",
+    "baseItemLevel": 64,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 147
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.1
+      }
+    ],
+    "requiredLevel": 52
+  },
+  "Crossbow_2_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Crossbow_2_Exceptional_DisplayName\", \"쇠뇌 2 (익셉셔널)\")",
+    "baseItemLevel": 34,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 63
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.1
+      }
+    ],
+    "requiredLevel": 27
+  },
+  "Crossbow_2_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Crossbow_2_Normal_DisplayName\", \"쇠뇌 2 (노멀)\")",
+    "baseItemLevel": 4,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 21
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.1
+      }
+    ],
+    "requiredLevel": 2
+  },
+  "Gloves_1_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Gloves_1_Elite_DisplayName\", \"장갑 1 (엘리트)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 40
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "Gloves_1_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Gloves_1_Exceptional_DisplayName\", \"장갑 1 (익셉셔널)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 16
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "Gloves_1_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Gloves_1_Normal_DisplayName\", \"장갑 1 (노멀)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 4
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "Gloves_2_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Gloves_2_Elite_DisplayName\", \"장갑 2 (엘리트)\")",
+    "baseItemLevel": 64,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 70
+      }
+    ],
+    "requiredLevel": 52
+  },
+  "Gloves_2_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Gloves_2_Exceptional_DisplayName\", \"장갑 2 (익셉셔널)\")",
+    "baseItemLevel": 34,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 28
+      }
+    ],
+    "requiredLevel": 27
+  },
+  "Gloves_2_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Gloves_2_Normal_DisplayName\", \"장갑 2 (노멀)\")",
+    "baseItemLevel": 4,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 7
+      }
+    ],
+    "requiredLevel": 2
+  },
+  "GreatSword_1_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"GreatSword_1_Elite_DisplayName\", \"대검 1 (엘리트)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 140
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "GreatSword_1_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"GreatSword_1_Exceptional_DisplayName\", \"대검 1 (익셉셔널)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 60
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "GreatSword_1_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"GreatSword_1_Normal_DisplayName\", \"대검 1 (노멀)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 20
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "GreatSword_2_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"GreatSword_2_Elite_DisplayName\", \"대검 2 (엘리트)\")",
+    "baseItemLevel": 64,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 182
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 52
+  },
+  "GreatSword_2_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"GreatSword_2_Exceptional_DisplayName\", \"대검 2 (익셉셔널)\")",
+    "baseItemLevel": 34,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 78
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 27
+  },
+  "GreatSword_2_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"GreatSword_2_Normal_DisplayName\", \"대검 2 (노멀)\")",
+    "baseItemLevel": 4,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 26
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 2
+  },
+  "Helmet_1_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_1_Elite_DisplayName\", \"가죽 모자 (엘리트)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 80
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "Helmet_1_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_1_Exceptional_DisplayName\", \"가죽 모자 (익셉셔널)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 32
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "Helmet_1_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_1_Normal_DisplayName\", \"가죽 모자 (노멀)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 8
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "Helmet_2_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_2_Elite_DisplayName\", \"셀릿 (엘리트)\")",
+    "baseItemLevel": 64,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 110
+      }
+    ],
+    "requiredLevel": 52
+  },
+  "Helmet_2_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_2_Exceptional_DisplayName\", \"셀릿 (익셉셔널)\")",
+    "baseItemLevel": 34,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 44
+      }
+    ],
+    "requiredLevel": 27
+  },
+  "Helmet_2_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_2_Normal_DisplayName\", \"셀릿 (노멀)\")",
+    "baseItemLevel": 4,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 11
+      }
+    ],
+    "requiredLevel": 2
+  },
+  "Helmet_3_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_3_Elite_DisplayName\", \"강철 헬름 (엘리트)\")",
+    "baseItemLevel": 67,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 140
+      }
+    ],
+    "requiredLevel": 55
+  },
+  "Helmet_3_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_3_Exceptional_DisplayName\", \"강철 헬름 (익셉셔널)\")",
+    "baseItemLevel": 37,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 56
+      }
+    ],
+    "requiredLevel": 30
+  },
+  "Helmet_3_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_3_Normal_DisplayName\", \"강철 헬름 (노멀)\")",
+    "baseItemLevel": 7,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 14
+      }
+    ],
+    "requiredLevel": 5
+  },
+  "Helmet_4_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_4_Elite_DisplayName\", \"강철 투구 (엘리트)\")",
+    "baseItemLevel": 70,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 170
+      }
+    ],
+    "requiredLevel": 58
+  },
+  "Helmet_4_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_4_Exceptional_DisplayName\", \"강철 투구 (익셉셔널)\")",
+    "baseItemLevel": 40,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 68
+      }
+    ],
+    "requiredLevel": 33
+  },
+  "Helmet_4_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_4_Normal_DisplayName\", \"강철 투구 (노멀)\")",
+    "baseItemLevel": 10,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 17
+      }
+    ],
+    "requiredLevel": 8
+  },
+  "Helmet_5_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_5_Elite_DisplayName\", \"황금가면 (엘리트)\")",
+    "baseItemLevel": 73,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 200
+      }
+    ],
+    "requiredLevel": 61
+  },
+  "Helmet_5_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_5_Exceptional_DisplayName\", \"황금가면 (익셉셔널)\")",
+    "baseItemLevel": 43,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 80
+      }
+    ],
+    "requiredLevel": 36
+  },
+  "Helmet_5_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_5_Normal_DisplayName\", \"황금가면 (노멀)\")",
+    "baseItemLevel": 13,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 20
+      }
+    ],
+    "requiredLevel": 11
+  },
+  "Helmet_6_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_6_Elite_DisplayName\", \"해골 투구 (엘리트)\")",
+    "baseItemLevel": 76,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 230
+      }
+    ],
+    "requiredLevel": 64
+  },
+  "Helmet_6_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_6_Exceptional_DisplayName\", \"해골 투구 (익셉셔널)\")",
+    "baseItemLevel": 46,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 92
+      }
+    ],
+    "requiredLevel": 39
+  },
+  "Helmet_6_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_6_Normal_DisplayName\", \"해골 투구 (노멀)\")",
+    "baseItemLevel": 16,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 23
+      }
+    ],
+    "requiredLevel": 14
+  },
+  "Helmet_7_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_7_Elite_DisplayName\", \"야만인 투구 (엘리트)\")",
+    "baseItemLevel": 79,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 260
+      }
+    ],
+    "requiredLevel": 67
+  },
+  "Helmet_7_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_7_Exceptional_DisplayName\", \"야만인 투구 (익셉셔널)\")",
+    "baseItemLevel": 49,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 104
+      }
+    ],
+    "requiredLevel": 42
+  },
+  "Helmet_7_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_7_Normal_DisplayName\", \"야만인 투구 (노멀)\")",
+    "baseItemLevel": 19,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 26
+      }
+    ],
+    "requiredLevel": 17
+  },
+  "Helmet_8_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_8_Elite_DisplayName\", \"왕관 투구 (엘리트)\")",
+    "baseItemLevel": 82,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 290
+      }
+    ],
+    "requiredLevel": 70
+  },
+  "Helmet_8_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_8_Exceptional_DisplayName\", \"왕관 투구 (익셉셔널)\")",
+    "baseItemLevel": 52,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 116
+      }
+    ],
+    "requiredLevel": 45
+  },
+  "Helmet_8_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Helmet_8_Normal_DisplayName\", \"왕관 투구 (노멀)\")",
+    "baseItemLevel": 22,
+    "baseStats": [
+      {
+        "statType": "DefensePower",
+        "operation": "Flat",
+        "value": 29
+      }
+    ],
+    "requiredLevel": 20
+  },
+  "OneHandedAxe_1_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_1_Elite_DisplayName\", \"한손 도끼 1 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 119
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedAxe_1_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_1_Exceptional_DisplayName\", \"한손 도끼 1 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 51
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedAxe_1_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_1_Normal_DisplayName\", \"한손 도끼 1 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 17
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedAxe_2_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_2_Elite_DisplayName\", \"한손 도끼 2 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 119
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedAxe_2_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_2_Exceptional_DisplayName\", \"한손 도끼 2 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 51
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedAxe_2_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_2_Normal_DisplayName\", \"한손 도끼 2 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 17
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedAxe_3_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_3_Elite_DisplayName\", \"한손 도끼 3 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 119
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedAxe_3_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_3_Exceptional_DisplayName\", \"한손 도끼 3 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 51
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedAxe_3_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_3_Normal_DisplayName\", \"한손 도끼 3 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 17
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedAxe_4_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_4_Elite_DisplayName\", \"한손 도끼 4 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 119
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedAxe_4_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_4_Exceptional_DisplayName\", \"한손 도끼 4 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 51
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedAxe_4_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_4_Normal_DisplayName\", \"한손 도끼 4 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 17
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedAxe_5_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_5_Elite_DisplayName\", \"한손 도끼 5 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 119
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedAxe_5_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_5_Exceptional_DisplayName\", \"한손 도끼 5 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 51
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedAxe_5_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedAxe_5_Normal_DisplayName\", \"한손 도끼 5 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 17
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedMace_1_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_1_Elite_DisplayName\", \"한손 메이스 1 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 126
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedMace_1_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_1_Exceptional_DisplayName\", \"한손 메이스 1 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 54
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedMace_1_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_1_Normal_DisplayName\", \"한손 메이스 1 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 18
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedMace_2_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_2_Elite_DisplayName\", \"한손 메이스 2 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 126
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedMace_2_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_2_Exceptional_DisplayName\", \"한손 메이스 2 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 54
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedMace_2_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_2_Normal_DisplayName\", \"한손 메이스 2 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 18
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedMace_3_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_3_Elite_DisplayName\", \"한손 메이스 3 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 126
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedMace_3_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_3_Exceptional_DisplayName\", \"한손 메이스 3 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 54
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedMace_3_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_3_Normal_DisplayName\", \"한손 메이스 3 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 18
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedMace_4_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_4_Elite_DisplayName\", \"한손 메이스 4 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 126
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedMace_4_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_4_Exceptional_DisplayName\", \"한손 메이스 4 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 54
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedMace_4_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_4_Normal_DisplayName\", \"한손 메이스 4 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 18
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedMace_5_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_5_Elite_DisplayName\", \"한손 메이스 5 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 126
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedMace_5_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_5_Exceptional_DisplayName\", \"한손 메이스 5 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 54
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedMace_5_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_5_Normal_DisplayName\", \"한손 메이스 5 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 18
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedMace_6_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_6_Elite_DisplayName\", \"한손 메이스 6 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 126
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedMace_6_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_6_Exceptional_DisplayName\", \"한손 메이스 6 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 54
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedMace_6_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedMace_6_Normal_DisplayName\", \"한손 메이스 6 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 18
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 0.9
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedSword_1_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_1_Elite_DisplayName\", \"한손 도검 1 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 98
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedSword_1_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_1_Exceptional_DisplayName\", \"한손 도검 1 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 42
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedSword_1_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_1_Normal_DisplayName\", \"한손 도검 1 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 14
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedSword_2_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_2_Elite_DisplayName\", \"한손 도검 2 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 98
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedSword_2_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_2_Exceptional_DisplayName\", \"한손 도검 2 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 42
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedSword_2_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_2_Normal_DisplayName\", \"한손 도검 2 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 14
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedSword_3_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_3_Elite_DisplayName\", \"한손 도검 3 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 98
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedSword_3_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_3_Exceptional_DisplayName\", \"한손 도검 3 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 42
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedSword_3_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_3_Normal_DisplayName\", \"한손 도검 3 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 14
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedSword_4_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_4_Elite_DisplayName\", \"한손 도검 4 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 98
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedSword_4_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_4_Exceptional_DisplayName\", \"한손 도검 4 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 42
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedSword_4_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_4_Normal_DisplayName\", \"한손 도검 4 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 14
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedSword_5_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_5_Elite_DisplayName\", \"한손 도검 5 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 98
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedSword_5_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_5_Exceptional_DisplayName\", \"한손 도검 5 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 42
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedSword_5_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_5_Normal_DisplayName\", \"한손 도검 5 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 14
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedSword_6_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_6_Elite_DisplayName\", \"한손 도검 6 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 98
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedSword_6_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_6_Exceptional_DisplayName\", \"한손 도검 6 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 42
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedSword_6_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_6_Normal_DisplayName\", \"한손 도검 6 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 14
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedSword_7_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_7_Elite_DisplayName\", \"한손 도검 7 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 98
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedSword_7_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_7_Exceptional_DisplayName\", \"한손 도검 7 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 42
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedSword_7_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_7_Normal_DisplayName\", \"한손 도검 7 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 14
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "OneHandedSword_8_Elite": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_8_Elite_DisplayName\", \"한손 도검 8 (Elite)\")",
+    "baseItemLevel": 61,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 98
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 50
+  },
+  "OneHandedSword_8_Exceptional": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_8_Exceptional_DisplayName\", \"한손 도검 8 (Exceptional)\")",
+    "baseItemLevel": 31,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 42
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 25
+  },
+  "OneHandedSword_8_Normal": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"OneHandedSword_8_Normal_DisplayName\", \"한손 도검 8 (Normal)\")",
+    "baseItemLevel": 1,
+    "baseStats": [
+      {
+        "statType": "AttackPower",
+        "operation": "Flat",
+        "value": 14
+      },
+      {
+        "statType": "AttackSpeed",
+        "operation": "Flat",
+        "value": 1.15
+      }
+    ],
+    "requiredLevel": 0
+  },
+  "Ring_1": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Ring_1_DisplayName\", \"반지 1\")",
+    "baseItemLevel": 1,
+    "baseStats": [],
+    "requiredLevel": 0
+  },
+  "Ring_2": {
+    "displayName": "NSLOCTEXT(\"DT_EquipmentBase [6639ADBFCAE5F766BB8B1DCE86D1F681]\", \"Ring_2_DisplayName\", \"반지 2\")",
+    "baseItemLevel": 1,
+    "baseStats": [],
+    "requiredLevel": 0
+  }
+}

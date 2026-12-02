@@ -1,0 +1,117 @@
+{
+  "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedAxe.DA_OneHandedAxe": {
+    "chargeAttackMontage": "None",
+    "comboAttackMontage": {
+      "refPath": "/Game/Assets/Skill/Animation/OneHandedMelee/ComboAttack/AM_OneHandedMelee_Combo.AM_OneHandedMelee_Combo"
+    },
+    "dodgeMontage": {
+      "refPath": "/Game/Assets/Skill/Animation/OneHandedMelee/Dodge/AM_OneHanded_Dodge.AM_OneHanded_Dodge"
+    },
+    "chargeLevel1Time": 0.5,
+    "chargeLevel2Time": 1,
+    "chargeLevel3Time": 3,
+    "maxChargeTime": 1.5,
+    "maxComboCount": 3,
+    "comboResetTime": 2,
+    "baseAttackRange": 100,
+    "weaponType": "OneHandedMelee",
+    "weaponName": "한손도끼",
+    "weaponDescription": "근접공격",
+    "canCombo": true,
+    "canCharge": true,
+    "baseAttackPower": 100,
+    "baseAttackSpeed": 1
+  },
+  "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedMace.DA_OneHandedMace": {
+    "chargeAttackMontage": "None",
+    "comboAttackMontage": {
+      "refPath": "/Game/Assets/Skill/Animation/OneHandedMelee/ComboAttack/AM_OneHandedMelee_Combo.AM_OneHandedMelee_Combo"
+    },
+    "dodgeMontage": {
+      "refPath": "/Game/Assets/Skill/Animation/OneHandedMelee/Dodge/AM_OneHanded_Dodge.AM_OneHanded_Dodge"
+    },
+    "chargeLevel1Time": 0.5,
+    "chargeLevel2Time": 1,
+    "chargeLevel3Time": 3,
+    "maxChargeTime": 1.5,
+    "maxComboCount": 3,
+    "comboResetTime": 2,
+    "baseAttackRange": 100,
+    "weaponType": "OneHandedMelee",
+    "weaponName": "한손둔기",
+    "weaponDescription": "근접공격",
+    "canCombo": true,
+    "canCharge": true,
+    "baseAttackPower": 100,
+    "baseAttackSpeed": 1
+  },
+  "/Game/InGame/Datas/PDA/Weapon/DA_OneHandedSword.DA_OneHandedSword": {
+    "chargeAttackMontage": "None",
+    "comboAttackMontage": {
+      "refPath": "/Game/Assets/Skill/Animation/OneHandedMelee/ComboAttack/AM_OneHandedMelee_Combo.AM_OneHandedMelee_Combo"
+    },
+    "dodgeMontage": {
+      "refPath": "/Game/Assets/Skill/Animation/OneHandedMelee/Dodge/AM_OneHanded_Dodge.AM_OneHanded_Dodge"
+    },
+    "chargeLevel1Time": 0.5,
+    "chargeLevel2Time": 1,
+    "chargeLevel3Time": 3,
+    "maxChargeTime": 1.5,
+    "maxComboCount": 3,
+    "comboResetTime": 2,
+    "baseAttackRange": 100,
+    "weaponType": "OneHandedMelee",
+    "weaponName": "한손검",
+    "weaponDescription": "근접공격",
+    "canCombo": true,
+    "canCharge": true,
+    "baseAttackPower": 100,
+    "baseAttackSpeed": 1
+  },
+  "/Game/InGame/Datas/PDA/Weapon/DA_TwoHandedSword.DA_TwoHandedSword": {
+    "chargeAttackMontage": "None",
+    "comboAttackMontage": {
+      "refPath": "/Game/Assets/Skill/Animation/TwoHandedMelee/TwoHandedSword/ComboAttack/AM_TwoHandedMelee_Combo.AM_TwoHandedMelee_Combo"
+    },
+    "dodgeMontage": {
+      "refPath": "/Game/Assets/Skill/Animation/TwoHandedMelee/TwoHandedSword/Dodge/AM_TwoHandedMelee_Dodge.AM_TwoHandedMelee_Dodge"
+    },
+    "chargeLevel1Time": 0.5,
+    "chargeLevel2Time": 1,
+    "chargeLevel3Time": 3,
+    "maxChargeTime": 1.5,
+    "maxComboCount": 3,
+    "comboResetTime": 2,
+    "baseAttackRange": 100,
+    "weaponType": "TwoHandedMelee",
+    "weaponName": "양손검   ",
+    "weaponDescription": "근접공격",
+    "canCombo": true,
+    "canCharge": true,
+    "baseAttackPower": 100,
+    "baseAttackSpeed": 1
+  },
+  "/Game/InGame/Datas/PDA/Weapon/DA_Unarmed.DA_Unarmed": {
+    "chargeAttackMontage": "None",
+    "comboAttackMontage": {
+      "refPath": "/Game/Assets/Skill/Animation/DualHandedMelee/AM_DualMelee_Combo.AM_DualMelee_Combo"
+    },
+    "dodgeMontage": {
+      "refPath": "/Game/Assets/Skill/Animation/DualHandedMelee/AM_DualMelee_Dodge.AM_DualMelee_Dodge"
+    },
+    "chargeLevel1Time": 0.5,
+    "chargeLevel2Time": 1,
+    "chargeLevel3Time": 3,
+    "maxChargeTime": 1.5,
+    "maxComboCount": 3,
+    "comboResetTime": 2,
+    "baseAttackRange": 100,
+    "weaponType": "Unarmed",
+    "weaponName": "맨손",
+    "weaponDescription": "근접공격",
+    "canCombo": true,
+    "canCharge": true,
+    "baseAttackPower": 100,
+    "baseAttackSpeed": 1
+  }
+}

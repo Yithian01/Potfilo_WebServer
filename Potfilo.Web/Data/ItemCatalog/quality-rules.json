@@ -1,0 +1,26 @@
+{
+  "Magic": {
+    "quality": "Magic",
+    "weight": 18,
+    "minAffixes": 1,
+    "maxAffixes": 2,
+    "maxPrefixes": 1,
+    "maxSuffixes": 1
+  },
+  "Normal": {
+    "quality": "Normal",
+    "weight": 80,
+    "minAffixes": 0,
+    "maxAffixes": 1,
+    "maxPrefixes": 0,
+    "maxSuffixes": 1
+  },
+  "Rare": {
+    "quality": "Rare",
+    "weight": 2,
+    "minAffixes": 2,
+    "maxAffixes": 4,
+    "maxPrefixes": 3,
+    "maxSuffixes": 3
+  }
+}
