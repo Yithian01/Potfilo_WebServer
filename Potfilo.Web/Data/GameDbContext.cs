@@ -35,6 +35,17 @@ public sealed class GameDbContext(DbContextOptions<GameDbContext> options) : DbC
         if (hasDeletedAt == 0)
             await Database.ExecuteSqlRawAsync("ALTER TABLE accounts ADD COLUMN deleted_at TEXT NULL");
 
+        if (!await CharacterClasses.AnyAsync(row => row.ClassKey == CharacterClass.StarterClassKey))
+        {
+            CharacterClasses.Add(new CharacterClass
+            {
+                ClassKey = CharacterClass.StarterClassKey,
+                DisplayName = "전사",
+                PreviewKey = "default_mannequin",
+            });
+            await SaveChangesAsync();
+        }
+
         await transaction.CommitAsync();
     }
 
@@ -72,14 +83,12 @@ public sealed class GameDbContext(DbContextOptions<GameDbContext> options) : DbC
             .IsDescending(false, true, false).HasFilter("deleted_at IS NULL").HasDatabaseName("ix_roster");
         characters.Property(row => row.Level).HasDefaultValue(1).HasSentinel(1);
         characters.Property(row => row.Experience).HasDefaultValue(0L);
-        characters.Property(row => row.AppearanceJson).HasDefaultValue("{}");
         characters.Property(row => row.Revision).HasDefaultValue(0L);
         characters.Property(row => row.CreatedAt).HasDefaultValueSql(UtcNow);
         characters.ToTable(table =>
         {
             table.HasCheckConstraint("ck_characters_level", "level >= 1");
             table.HasCheckConstraint("ck_characters_experience", "experience >= 0");
-            table.HasCheckConstraint("ck_characters_appearance", "json_valid(appearance_json) AND substr(ltrim(appearance_json, char(9, 10, 13, 32)), 1, 1) IN ('{', '[')");
             table.HasCheckConstraint("ck_characters_revision", "revision >= 0");
         });
 

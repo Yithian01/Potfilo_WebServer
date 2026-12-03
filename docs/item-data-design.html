@@ -104,19 +104,21 @@
     <section id="preview">
       <h2>캐릭터 선택창에서 장착 외형 가져오기</h2>
       <ol>
-        <li><code>GET /api/characters</code>는 액세스 토큰에서 읽은 계정 ID로 삭제되지 않은 캐릭터 목록을 조회합니다.</li>
-        <li><code>GET /api/characters/{id}/loadout</code>는 선택한 캐릭터의 소유권을 검사한 뒤, 장착된 행만 읽어 <code>slotKey</code>와 <code>definitionKey</code>를 반환합니다. 캐릭터가 없거나 내 계정 소유가 아니면 <code>404</code>, 내 캐릭터에 장비가 비어 있으면 <code>equipment: []</code>를 반환하는 계약을 권장합니다.</li>
-        <li>Unreal은 <code>definitionKey</code>로 로컬 장비 PDA를 찾고 <code>equipmentStaticMesh</code>와 슬롯별 소켓을 적용합니다. 좌우 무기·반지는 실제 슬롯 키로 구분합니다.</li>
+        <li><code>GET /api/characters</code>는 액세스 토큰에서 읽은 계정 ID로 삭제되지 않은 캐릭터를 조회합니다. 각 캐릭터의 ID, 이름, 레벨, 직업 표시명과 장착된 왼손 무기·오른손 무기·헬멧의 <code>slotKey</code>, <code>definitionKey</code>, <code>twoHanded</code>를 한 번에 반환합니다.</li>
+        <li>Unreal은 공통 마네킹을 표시하고 <code>definitionKey</code>로 로컬 장비 PDA를 찾습니다. PDA에서 메시와 슬롯별 소켓을 읽고, 서버가 전달한 <code>twoHanded</code>를 프리뷰 자세에 사용합니다.</li>
       </ol>
-      <p class="muted">아래는 제안 API의 응답 예시입니다. 캐릭터 ID와 프리뷰 키는 예시 값이며 <code>OneHandedSword_1</code>은 Unreal에서 확인한 실제 <code>itemId</code>입니다.</p>
-      <pre><code id="preview-json">{
-  "characterId": "d12d1696-79ce-43a0-900a-5395479a643b",
-  "previewKey": "warrior_default",
-  "equipment": [
-    { "slotKey": "right_weapon", "definitionKey": "OneHandedSword_1" },
-    { "slotKey": "left_ring", "definitionKey": "Ring_1" }
-  ]
-}</code></pre>
+      <p class="muted">아래는 목록 응답 예시입니다. 캐릭터 정보는 예시 값이며 <code>GreaSword_1</code>은 Unreal에서 확인한 실제 양손검 <code>itemId</code>입니다.</p>
+      <pre><code id="preview-json">[
+  {
+    "characterId": "d12d1696-79ce-43a0-900a-5395479a643b",
+    "displayName": "아린",
+    "level": 12,
+    "className": "전사",
+    "equipment": [
+      { "slotKey": "right_weapon", "definitionKey": "GreaSword_1", "twoHanded": true }
+    ]
+  }
+]</code></pre>
       <p>확인한 한손검의 장착 메시 경로는 <code>/Game/Assets/Item/OneHandedSword/SM/SM_OneHandSword.SM_OneHandSword</code>입니다. 오른손 소켓은 <code>RightOneHandedMelee</code>, 왼손은 <code>LeftOneHandedMelee</code>입니다. 반면 <code>DA_Armor_1</code>과 <code>DA_Ring_1</code>의 <code>equipmentStaticMesh</code>는 비어 있었습니다. 프리뷰는 메시가 없는 슬롯을 그대로 처리하고, 갑옷 외형이 필요하면 해당 캐릭터의 외형 에셋 연결 규칙을 별도로 확정합니다. 월드 드랍용 <code>worldItemStaticMesh</code>가 장착 외형도 표현하는지는 에셋과 장착 규칙에서 확인해야 합니다.</p>
       <h3>Unreal에 전달할 정보</h3>
       <p>장착 외형 프리뷰는 슬롯과 원형 키를 사용합니다. 아이템 툴팁이 있는 화면에는 <code>itemUid</code>, 원형 키, 품질과 접사 키, 확정 효과를 내려줍니다. Unreal은 접사 키로 로컬 카탈로그의 표시 이름을 찾고, 확정 효과의 스탯·연산·수치를 렌더링합니다. 후보 가중치, 적용 조건, 추첨 범위는 드랍을 결정하는 서버에서 사용합니다.</p>
@@ -137,10 +139,10 @@
       <ol>
         <li><strong>원형 매핑을 확인합니다.</strong> <code>definition_key</code>에 Unreal의 실제 <code>itemId</code>, <code>ue_asset_key</code>에 장비 PDA 참조를 매핑합니다. 내보내기에서 <code>itemId</code> 중복, 비어 있는 키, 깨진 <code>equipmentBaseRow</code>를 검사했습니다. 예를 들어 양손검 샘플의 파일 이름은 <code>DA_TwoHandedSword_1</code>이고 실제 <code>itemId</code>는 <code>GreaSword_1</code>, 행 키는 <code>GreatSword_1_Normal</code>입니다.</li>
         <li><strong>작은 데이터 세트로 검증합니다.</strong> 한손검과 반지 원형을 등록하고, 같은 캐릭터에 장착 행을 만든 뒤 선택창에서 한손검 메시와 좌우 소켓, 메시 없는 반지 처리를 확인합니다. <code>Weapon</code>과 <code>Ring</code>은 장비 분류이고, <code>right_weapon</code>과 <code>left_ring</code> 등은 실제 저장 슬롯입니다. 양손검의 반대손 점유는 서버 장착 규칙에서 검사합니다.</li>
-        <li><strong>목록과 프리뷰 API를 연결합니다.</strong> 로그인한 계정의 캐릭터만 반환하고, 다른 계정의 캐릭터 ID는 조회할 수 없는지 확인합니다. Unreal은 목록을 받은 뒤 선택한 캐릭터의 장착 외형만 요청합니다.</li>
+        <li><strong>Unreal 선택창에 목록 API를 연결합니다.</strong> 로그인한 계정의 캐릭터와 프리뷰 장비를 한 번에 읽고, 다른 계정의 캐릭터가 목록에 섞이지 않는지 확인합니다.</li>
         <li><strong>드랍 영속화를 붙입니다.</strong> 드랍·품질·접사 카탈로그를 내보내고, 확정 아이템과 효과를 저장한 뒤 재접속해 같은 UID와 수치가 복원되는지 검증합니다.</li>
       </ol>
-      <p>프리뷰·드랍 저장 API의 응답과 동작은 이 문서의 설계안입니다.</p>
+      <p>아이템 상세와 드랍 저장 API의 응답과 동작은 이 문서의 설계안입니다.</p>
       <p><a href="schema.html">기존 .NET 게임 서버 DB 스키마</a> · <a href="https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor">Epic Games · Unreal MCP 문서</a></p>
     </section>
   </main>

@@ -26,9 +26,6 @@ public sealed class Character
     [Column("experience")]
     public long Experience { get; set; }
 
-    [Column("appearance_json")]
-    public string AppearanceJson { get; set; } = "{}";
-
     [Column("revision")]
     public long Revision { get; set; }
 

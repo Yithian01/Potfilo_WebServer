@@ -6,6 +6,8 @@ namespace Potfilo.Web.Models.Characters;
 [Table("character_classes")]
 public sealed class CharacterClass
 {
+    internal const string StarterClassKey = "warrior";
+
     [Column("class_key")]
     [MaxLength(48)]
     public required string ClassKey { get; set; }

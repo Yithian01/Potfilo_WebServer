@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>게임 관리 | Potfilo</title>
+    <link id="theme-fonts" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=JetBrains+Mono&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Noto+Serif+KR:wght@600;700&amp;display=swap">
+    <link rel="stylesheet" href="admin.css">
+    <script src="admin.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="site-header-inner">
+            <div class="brand"><span class="brand-mark" aria-hidden="true"><span>P</span></span> Potfilo</div>
+            <div class="header-actions">
+                <button id="theme-toggle" class="button button-secondary" type="button" aria-pressed="false">다크 모드</button>
+                <button id="logout" class="button button-secondary" type="button" hidden>로그아웃</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        <section id="login-panel" class="login-panel" aria-labelledby="login-title">
+            <h1 id="login-title">관리자 로그인</h1>
+            <p class="login-description">게임 계정, 캐릭터, 아이템을 조회합니다.</p>
+            <form id="login-form" method="post">
+                <label for="user-name">아이디</label>
+                <input id="user-name" name="userName" autocomplete="username" maxlength="128" required>
+                <label for="password">비밀번호</label>
+                <input id="password" name="password" type="password" autocomplete="current-password" maxlength="128" required>
+                <button id="login-button" class="button button-primary" type="submit">로그인</button>
+                <p id="login-status" class="status" role="status"></p>
+            </form>
+        </section>
+
+        <section id="workspace" aria-labelledby="workspace-title" hidden>
+            <div class="page-heading">
+                <h1 id="workspace-title" tabindex="-1">게임 관리</h1>
+                <p>계정과 캐릭터를 선택해 보유 아이템을 조회하세요.</p>
+            </div>
+            <div class="workspace-grid">
+                <section class="panel accounts-panel" aria-labelledby="accounts-title">
+                    <header class="panel-header">
+                        <h2 id="accounts-title">유저</h2>
+                        <span id="account-count" class="count"></span>
+                    </header>
+                    <p id="accounts-status" class="status panel-status" role="status"></p>
+                    <ul id="accounts" class="selection-list"></ul>
+                </section>
+                <section class="panel characters-panel" aria-labelledby="characters-title">
+                    <header class="panel-header">
+                        <h2 id="characters-title">캐릭터</h2>
+                        <span id="character-account" class="context"></span>
+                    </header>
+                    <div id="character-sort-controls" class="character-sort" hidden>
+                        <label for="character-sort">정렬</label>
+                        <select id="character-sort">
+                            <option value="recent" selected>최근 플레이순</option>
+                            <option value="level">높은 레벨순</option>
+                        </select>
+                    </div>
+                    <p id="characters-status" class="status panel-status" role="status"></p>
+                    <ul id="characters" class="selection-list"></ul>
+                </section>
+                <section id="character-detail" class="panel character-detail" aria-labelledby="character-detail-title" hidden>
+                    <header class="panel-header">
+                        <h2 id="character-detail-title">캐릭터 상세</h2>
+                    </header>
+                </section>
+                <section id="items-panel" class="panel items-panel" aria-labelledby="items-title" hidden>
+                    <header class="panel-header">
+                        <h2 id="items-title">아이템</h2>
+                        <span id="item-character" class="context"></span>
+                    </header>
+                    <p id="items-status" class="status panel-status" role="status"></p>
+                    <div id="items"></div>
+                </section>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

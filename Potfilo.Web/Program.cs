@@ -29,7 +29,8 @@ builder.Services.AddScoped<IPasswordHasher<Account>, PasswordHasher<Account>>();
 builder.Services.AddDataProtection().UseEphemeralDataProtectionProvider();
 builder.Services.AddAuthentication(BearerTokenDefaults.AuthenticationScheme)
     .AddBearerToken(options => options.BearerTokenExpiration = TimeSpan.FromMinutes(30));
-builder.Services.AddAuthorizationBuilder().SetDefaultPolicy(new AuthorizationPolicyBuilder()
+var adminAccountIds = builder.Configuration.GetSection("Admin:AccountIds").Get<Guid[]>() ?? [];
+var activeAccountPolicy = new AuthorizationPolicyBuilder()
     .RequireAuthenticatedUser()
     .RequireAssertion(async context =>
     {
@@ -41,7 +42,14 @@ builder.Services.AddAuthorizationBuilder().SetDefaultPolicy(new AuthorizationPol
         return await db.Accounts.AnyAsync(row => row.AccountId == accountId && row.IsEnabled && row.DeletedAt == null,
             http.RequestAborted);
     })
-    .Build());
+    .Build();
+builder.Services.AddAuthorizationBuilder()
+    .SetDefaultPolicy(activeAccountPolicy)
+    .AddPolicy("AdminOnly", policy => policy
+        .Combine(activeAccountPolicy)
+        .RequireAssertion(context =>
+            Guid.TryParse(context.User.FindFirstValue(ClaimTypes.NameIdentifier), out var accountId)
+            && adminAccountIds.Contains(accountId)));
 builder.Services.AddControllers()
     .ConfigureApiBehaviorOptions(options =>
     {
@@ -61,11 +69,14 @@ await using (var scope = app.Services.CreateAsyncScope())
     await scope.ServiceProvider.GetRequiredService<ApplicationDbContext>().Database.EnsureCreatedAsync();
     var gameDb = scope.ServiceProvider.GetRequiredService<GameDbContext>();
     await gameDb.InitializeAsync();
+    await CharacterSchemaUpgrade.RemoveAppearanceAsync(gameDb);
     await ItemCatalogSeeder.SeedAsync(gameDb);
     await AffixCatalogSeeder.SeedAsync(gameDb);
 }
 
 app.UseExceptionHandler();
+app.UseDefaultFiles();
+app.UseStaticFiles();
 app.UseAuthentication();
 app.UseAuthorization();
 if (app.Environment.IsDevelopment())
