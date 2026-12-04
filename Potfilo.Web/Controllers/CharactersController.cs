@@ -16,7 +16,9 @@ public sealed class CharactersController(GameDbContext db) : ControllerBase
     private const int StartingLevel = 1;
     private const int MaxCharactersPerAccount = 4;
     private const string StarterSwordKey = "OneHandedSword_1";
-    private const string StarterSwordSlot = "right_weapon";
+    private const string HelmetSlot = "helmet";
+    private const string LeftWeaponSlot = "left_weapon";
+    private const string RightWeaponSlot = "right_weapon";
 
     [HttpGet]
     [ProducesResponseType<CharacterPreviewResponse[]>(StatusCodes.Status200OK)]
@@ -49,16 +51,19 @@ public sealed class CharactersController(GameDbContext db) : ControllerBase
             from item in db.CharacterItems
             where characterIds.Contains(item.CharacterId) && item.Location == "equipped"
             where activeCharacters.Any(character => character.CharacterId == item.CharacterId)
-            where item.SlotKey == "left_weapon" || item.SlotKey == "right_weapon" || item.SlotKey == "helmet"
+            where item.SlotKey == LeftWeaponSlot || item.SlotKey == RightWeaponSlot || item.SlotKey == HelmetSlot
             join definition in db.ItemDefinitions on item.DefinitionKey equals definition.DefinitionKey
             orderby item.SlotKey
             select new
             {
                 item.CharacterId,
-                Preview = new PreviewEquipment(item.SlotKey!, item.DefinitionKey, definition.TwoHanded),
+                item.SlotKey,
+                item.DefinitionKey,
+                definition.TwoHanded,
             }
         ).ToListAsync(cancellation);
-        var equipmentByCharacter = equipment.ToLookup(item => item.CharacterId, item => item.Preview);
+        var equipmentByCharacter = equipment.ToLookup(item => item.CharacterId,
+            item => new PreviewEquipment(ToUnrealSlot(item.SlotKey), item.DefinitionKey, item.TwoHanded));
 
         var roster = new List<CharacterPreviewResponse>(characters.Length);
         for (var index = 0; index < characters.Length; index++)
@@ -112,7 +117,7 @@ public sealed class CharactersController(GameDbContext db) : ControllerBase
             where definition.DefinitionKey == StarterSwordKey && !definition.TwoHanded
                   && definition.RequiredLevel <= StartingLevel
             join slot in db.DefinitionSlots on definition.DefinitionKey equals slot.DefinitionKey
-            where slot.SlotKey == StarterSwordSlot
+            where slot.SlotKey == RightWeaponSlot
             select definition.DefinitionKey
         ).AnyAsync(cancellation);
 
@@ -137,12 +142,12 @@ public sealed class CharactersController(GameDbContext db) : ControllerBase
             ItemLevel = StartingLevel,
             QualityKey = "Normal",
             Location = "equipped",
-            SlotKey = StarterSwordSlot,
+            SlotKey = RightWeaponSlot,
         });
         await db.SaveChangesAsync(cancellation);
         await transaction.CommitAsync(cancellation);
 
-        var equipment = new PreviewEquipment(StarterSwordSlot, StarterSwordKey, TwoHanded: false);
+        var equipment = new PreviewEquipment(ToUnrealSlot(RightWeaponSlot), StarterSwordKey, TwoHanded: false);
         var response = new CharacterPreviewResponse(character.CharacterId, character.DisplayName,
             character.Level, className, [equipment]);
         return StatusCode(StatusCodes.Status201Created, response);
@@ -167,6 +172,14 @@ public sealed class CharactersController(GameDbContext db) : ControllerBase
 
         return updated > 0 ? NoContent() : NotFound();
     }
+
+    private static UnrealEquipmentSlot ToUnrealSlot(string? slotKey) => slotKey switch
+    {
+        HelmetSlot => UnrealEquipmentSlot.Helmet,
+        LeftWeaponSlot => UnrealEquipmentSlot.LeftWeapon,
+        RightWeaponSlot => UnrealEquipmentSlot.RightWeapon,
+        _ => throw new InvalidOperationException($"Unsupported character preview slot: '{slotKey}'."),
+    };
 
     private IQueryable<Character> ActiveCharactersFor(Guid accountId) =>
         db.Characters.Where(character => character.AccountId == accountId && character.DeletedAt == null);
