@@ -9,6 +9,6 @@ public sealed class RegisterRequest
     public required string UserName { get; init; }
 
     [Required]
-    [StringLength(128, MinimumLength = 15)]
+    [StringLength(128, MinimumLength = 8)]
     public required string Password { get; init; }
 }

@@ -88,16 +88,20 @@ public sealed class CharactersController(GameDbContext db) : ControllerBase
         if (!Guid.TryParse(User.FindFirstValue(ClaimTypes.NameIdentifier), out var accountId))
             return Unauthorized();
 
-        if (request.ClassKey != CharacterClass.StarterClassKey)
+        await using var transaction = await db.Database.BeginTransactionAsync(cancellation);
+        var className = await db.CharacterClasses
+            .Where(row => row.ClassKey == request.ClassKey)
+            .Select(row => row.DisplayName)
+            .SingleOrDefaultAsync(cancellation);
+        if (className is null)
         {
-            ModelState.AddModelError(nameof(request.ClassKey), "Only the warrior class is available.");
+            ModelState.AddModelError(nameof(request.ClassKey), "Unknown character class.");
             return UnprocessableEntity(new ValidationProblemDetails(ModelState)
             {
                 Status = StatusCodes.Status422UnprocessableEntity,
             });
         }
 
-        await using var transaction = await db.Database.BeginTransactionAsync(cancellation);
         // Recheck inside the write transaction so withdrawal and creation cannot cross.
         if (!await db.Accounts.AnyAsync(account => account.AccountId == accountId &&
             account.IsEnabled && account.DeletedAt == null, cancellation))
@@ -108,10 +112,6 @@ public sealed class CharactersController(GameDbContext db) : ControllerBase
             return Problem(statusCode: StatusCodes.Status409Conflict, title: "Character limit reached.",
                 detail: $"An account can have up to {MaxCharactersPerAccount} characters.");
 
-        var className = await db.CharacterClasses
-            .Where(row => row.ClassKey == CharacterClass.StarterClassKey)
-            .Select(row => row.DisplayName)
-            .SingleOrDefaultAsync(cancellation);
         var starterAvailable = await (
             from definition in db.ItemDefinitions
             where definition.DefinitionKey == StarterSwordKey && !definition.TwoHanded
@@ -121,15 +121,15 @@ public sealed class CharactersController(GameDbContext db) : ControllerBase
             select definition.DefinitionKey
         ).AnyAsync(cancellation);
 
-        if (className is null || !starterAvailable)
+        if (!starterAvailable)
             return Problem(statusCode: StatusCodes.Status500InternalServerError, title: "Starter character data is unavailable.");
 
         var character = new Character
         {
             CharacterId = Guid.NewGuid(),
             AccountId = accountId,
-            ClassKey = CharacterClass.StarterClassKey,
-            DisplayName = request.DisplayName.Trim(),
+            ClassKey = request.ClassKey,
+            DisplayName = request.DisplayName,
             Level = StartingLevel,
         };
         db.Characters.Add(character);

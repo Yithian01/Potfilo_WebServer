@@ -84,7 +84,6 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI();
 }
-app.MapGet("/", () => Results.Text("웹서버 실행중", "text/plain; charset=utf-8"));
 app.MapGet("/api/v1/health/live", () => Results.Ok(new { status = "ok" }));
 app.MapControllers();
 await app.RunAsync();

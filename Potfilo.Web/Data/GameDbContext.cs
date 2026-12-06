@@ -35,16 +35,13 @@ public sealed class GameDbContext(DbContextOptions<GameDbContext> options) : DbC
         if (hasDeletedAt == 0)
             await Database.ExecuteSqlRawAsync("ALTER TABLE accounts ADD COLUMN deleted_at TEXT NULL");
 
-        if (!await CharacterClasses.AnyAsync(row => row.ClassKey == CharacterClass.StarterClassKey))
-        {
-            CharacterClasses.Add(new CharacterClass
-            {
-                ClassKey = CharacterClass.StarterClassKey,
-                DisplayName = "전사",
-                PreviewKey = "default_mannequin",
-            });
-            await SaveChangesAsync();
-        }
+        await Database.ExecuteSqlRawAsync("""
+            INSERT INTO character_classes (class_key, display_name, preview_key) VALUES
+                ('warrior', '전사', 'default_mannequin'),
+                ('rouge', '도적', 'default_mannequin'),
+                ('mage', '마법사', 'default_mannequin')
+            ON CONFLICT(class_key) DO NOTHING
+            """);
 
         await transaction.CommitAsync();
     }

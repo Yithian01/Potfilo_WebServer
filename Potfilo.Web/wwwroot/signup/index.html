@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#151415">
+    <title>게임 계정 만들기 · MOORHAVEN</title>
+    <link rel="stylesheet" href="../shared/player.css">
+    <script src="./signup.js" defer></script>
+</head>
+<body>
+    <main>
+        <div class="crest"><img src="../shared/images/moorhaven.webp" alt="MOORHAVEN" width="112" height="112"></div>
+        <section id="registration" aria-labelledby="title">
+            <h1 id="title">게임 계정 만들기</h1>
+            <p class="intro">가입한 아이디로 게임에서 로그인할 수 있습니다.</p>
+            <noscript>회원가입을 진행하려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+            <form id="signup" method="post" novalidate>
+                <fieldset disabled>
+                    <legend>계정 정보</legend>
+                    <label for="userName">아이디</label>
+                    <input id="userName" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="128" aria-describedby="userName-error">
+                    <p class="error" id="userName-error"></p>
+                    <label for="password">비밀번호</label>
+                    <p class="hint" id="password-hint">8~128자로 입력해 주세요.</p>
+                    <input id="password" type="password" autocomplete="new-password" required minlength="8" maxlength="128" aria-describedby="password-hint password-error">
+                    <p class="error" id="password-error"></p>
+                    <label for="confirm">비밀번호 확인</label>
+                    <input id="confirm" type="password" autocomplete="new-password" required maxlength="128" aria-describedby="confirm-error">
+                    <p class="error" id="confirm-error"></p>
+                    <button type="submit">가입하기</button>
+                </fieldset>
+                <p id="status" role="alert"></p>
+            </form>
+        </section>
+        <section id="success" hidden aria-labelledby="success-title">
+            <h1 id="success-title" tabindex="-1">가입이 완료되었습니다</h1>
+            <dl><dt>게임 아이디</dt><dd id="login-name"></dd></dl>
+            <p class="intro">게임을 실행한 뒤 이 아이디로 로그인하세요.</p>
+            <nav><a href="/login/">웹에서 로그인</a></nav>
+        </section>
+        <nav aria-label="사이트 메뉴"><a href="/">메인으로</a></nav>
+    </main>
+</body>
+</html>

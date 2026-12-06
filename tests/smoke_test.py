@@ -73,7 +73,9 @@ def main():
                   "score": 30, "date": timestamp}
         server = start()
         try:
-            assert request(base, "/") == (200, "text/plain", "웹서버 공부중".encode())
+            status, content_type, home = request(base, "/")
+            assert (status, content_type) == (200, "text/html")
+            assert b'href="/login/"' in home and b'href="/signup/"' in home
             status, content_type, html = request(base, "/api/Values")
             assert (status, content_type) == (200, "text/html") and b"Test1" in html and b"red" in html
             assert request(base, "/swagger/v1/swagger.json")[0] == 200

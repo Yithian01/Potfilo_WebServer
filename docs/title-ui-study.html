@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>게임 타이틀에서 회원가입 화면으로 · UI 에셋 분석</title>
+<style>
+* { box-sizing:border-box }
+body { margin:0; background:#171615; color:#e9decf; font:16px/1.7 "Malgun Gothic",system-ui,sans-serif; word-break:keep-all; overflow-wrap:anywhere }
+main { max-width:1120px; margin:auto; padding:clamp(18px,4vw,54px) }
+h1,h2,h3 { font-family:Batang,Georgia,serif; line-height:1.35; color:#f3e1c8 }
+h1 { font-size:clamp(2rem,5vw,3.7rem); margin:.3em 0 }
+h2 { font-size:1.65rem; margin:0 0 .6em }
+h3 { margin:0 0 .4em }
+p { margin:.6em 0 1em }
+section { margin:40px 0; border-top:1px solid #69503a; padding-top:24px }
+figure { margin:0 }
+img { display:block; max-width:100%; height:auto }
+figcaption,small { color:#c8baaa; font-size:.88rem }
+figcaption { padding-top:8px }
+code { color:#e2c397; font-size:.9em }
+.grid,.states { display:grid; gap:16px; grid-template-columns:repeat(2,minmax(0,1fr)) }
+.states { grid-template-columns:repeat(3,minmax(0,1fr)) }
+.scene { background:#201d1d url(assets/title-ui/T_MainScreen_Act1.png) center / cover; padding:clamp(20px,4vw,52px); min-height:410px; display:flex; align-items:center; border:1px solid #71573e }
+.panel { width:min(100%,320px); padding:18px 24px 22px; background:#171514f2; border:1px solid #a17e54; outline:1px solid #514031; outline-offset:-5px }
+.panel>img { width:80px; margin:auto }
+.panel h3 { text-align:center }
+.field { display:block; margin-top:9px; font-size:.85rem }
+.field::after { content:""; display:block; height:29px; border:1px solid #7d6852; background:#24201c }
+.cta { display:block; margin:16px auto 0; padding:6px; text-align:center; font-weight:bold; color:#f0d4ac; background:#3c2b21; border:1px solid #a5845e }
+.identity { display:grid; grid-template-columns:minmax(90px,27%) 1fr; align-items:center; gap:16px; background:#221f1d; padding:16px }
+.panelref { width:min(100%,340px); margin:12px 0 }
+li { margin-bottom:.5em }
+@media(max-width:680px) { .grid,.states { grid-template-columns:1fr } .scene { padding-top:135px; background-position:68% top; min-height:0 } .panel { width:100% } }
+</style>
+<main>
+<header><h1>게임 타이틀에서 회원가입 화면으로</h1>
+<p>타이틀에서 브라우저로 넘어왔을 때 같은 게임임을 알아보게 하는 단서는 달빛 아래의 야영지, 산양 두개골 문장, 청동색 버튼 테두리다. 웹에서는 이 세 요소를 살리고, 계정 입력 영역에는 균일한 어두운 바탕을 둔다.</p></header>
+<section><h2>회원가입 배치 시안</h2>
+<figure><div class="scene" role="img" aria-label="달빛과 모닥불이 있는 야영지의 왼쪽에 무어헤이븐 문장과 세 입력란이 있는 가입 패널을 배치한 시안">
+<div class="panel" aria-hidden="true"><img src="assets/title-ui/T_GameIcon_Moorhaven_Gothic.png" alt=""><h3>게임 계정 만들기</h3><span class="field">아이디</span><span class="field">비밀번호</span><small>8~128자로 입력해 주세요.</small><span class="field">비밀번호 확인</span><span class="cta">가입하기</span></div></div>
+<figcaption>원본 배경과 문장을 조합한 웹 배치 예시. PC에서는 왼쪽 안개 위에 폼을 두어 오른쪽 인물과 불빛을 살린다. 좁은 화면에서는 배경 상단을 남기고 폼이 화면 폭을 사용한다.</figcaption></figure></section>
+<section><h2>어느 배경과 문장을 쓸까</h2>
+<p>타이틀 위젯 <code>Content/UI/Title/WBP_Title.uasset</code>의 참조 목록에서 <code>T_MainScreen_Act1</code>, <code>T_GameIcon_Moorhaven_Gothic</code>, 회원가입 버튼 세 상태를 확인했다. 같은 폴더에 두 가지 이름의 문장이 있으므로 타이틀과 이어지는 가입 화면에는 위젯이 참조하는 조합을 우선한다.</p>
+<div class="grid">
+<figure><img src="assets/title-ui/T_MainScreen_Act1.png" alt="달과 성채를 바라보는 인물 옆에 모닥불이 타는 야영지"><figcaption><b>T_MainScreen_Act1</b> · 1920 × 1080<br>달과 불꽃은 오른쪽에 모여 있고 왼쪽에는 어두운 안개가 넓게 남는다. 가입 패널을 올리기 좋은 구도다.</figcaption></figure>
+<figure><img src="assets/title-ui/PotfolioMHTitleBG.png" alt="숲속에서 사냥꾼과 거대한 생물이 대치하는 장면"><figcaption><b>PotfolioMHTitleBG</b> · 1672 × 940<br>왼쪽 사냥꾼과 오른쪽 괴물의 대치가 핵심이다. 두 피사체가 모두 보이는 게임 소개 배너 후보로 둔다.</figcaption></figure>
+<div class="identity"><img src="assets/title-ui/T_GameIcon_Moorhaven_Gothic.png" alt="두개골 아래 MOORHAVEN 글자가 새겨진 문장"><p><b>MOORHAVEN</b><br>500 × 500 · 적갈색 금속과 뿔이 위로 솟은 문장. 원본 비율로 폼 제목 위에 놓는다.</p></div>
+<div class="identity"><img src="assets/title-ui/DreadHunt_TitleLogo.png" alt="가시 장식에 DREAD HUNT 글자를 겹친 로고"><p><b>DREAD HUNT</b><br>200 × 200 · 밝은 금속 글자가 두 줄로 겹친 로고. 어느 이름을 사이트 전체에 쓸지는 별도의 브랜드 결정이다.</p></div>
+</div></section>
+<section><h2>버튼과 패널에서 가져올 디테일</h2>
+<div class="states">
+<figure><img src="assets/title-ui/T_Title_Register_Normal.png" alt="갈색 금속판의 회원가입 버튼"><figcaption>기본 · 어두운 갈색 바탕과 가는 청동선</figcaption></figure>
+<figure><img src="assets/title-ui/T_Title_Register_Hover.png" alt="테두리와 글씨가 밝아진 회원가입 버튼"><figcaption>가리킴 · 모서리와 양 끝 장식이 밝아짐</figcaption></figure>
+<figure><img src="assets/title-ui/T_Title_Register_Press.png" alt="표면이 어두워진 회원가입 버튼"><figcaption>누름 · 중앙 표면과 테두리의 밝기가 낮아짐</figcaption></figure>
+</div>
+<p>세 원본은 모두 500 × 100이며 ‘회원가입’ 글자가 그림에 포함돼 있다. 실제 폼에는 HTML 버튼을 쓰고 얇은 이중 테두리와 표면 밝기 변화만 CSS로 옮긴다. 그러면 ‘가입하기’와 ‘가입 중…’을 바꿀 수 있고 키보드 포커스도 독립적으로 표시할 수 있다.</p>
+<figure><img class="panelref" src="assets/title-ui/T_LoadingPanel.png" alt="청동 모서리 장식과 로딩중 글자가 들어간 검은 패널"><figcaption>T_LoadingPanel · 600 × 350. 모서리 장식과 무광 표면을 참고한다. 중앙에 ‘로딩중’이 새겨져 있어 가입 폼의 바탕은 CSS로 구성한다.</figcaption></figure></section>
+<section><h2>현재 가입 페이지에 적용하는 순서</h2>
+<ol><li><code>wwwroot/signup/images/</code>에 배경과 문장의 웹용 파생본을 둔다. 배경은 데스크톱·모바일에 맞는 크기로 WebP를 만들고, 문장은 투명 여백과 비율을 보존한다.</li>
+<li><code>signup.css</code>의 녹색 배경과 밝은 종이색 카드를 야영지와 먹색 패널로 교체한다. 시안의 제안 색은 패널 <code>#171514</code>, 테두리 <code>#A17E54</code>, 제목 <code>#F3E1C8</code>다. 제목은 명조, 입력과 오류 안내는 고딕으로 구분한다.</li>
+<li><code>index.html</code>의 장식 기호 자리에 문장을 넣는다. 모바일에서는 폼 높이에 따라 문서가 스크롤되게 하고 입력란과 제출 버튼의 기존 48px 최소 높이를 유지한다.</li>
+<li>기본·가리킴·누름 외에 키보드 포커스, 전송 중 상태, 중복 아이디 오류, 가입 완료 화면을 확인한다. 320px 너비에서도 8~128자 안내와 오류가 잘리지 않아야 한다.</li></ol></section>
+<footer><small>조사 원본 · <code>C:\Work\Unreal\PotfolioMH\Content\Assets\UI\Title</code><br>루트 2개, Title 15개, Popup 4개, CharacterSelect 27개로 총 48개 패키지를 확인했다. 이 문서에 사용한 텍스처 8개는 패키지의 원본 픽셀을 PNG로 추출해 <code>docs/assets/title-ui/</code>에 저장했다. 위 배치는 웹 적용 제안이며 게임 실행 화면 캡처와는 구분된다.</small></footer>
+</main></html>

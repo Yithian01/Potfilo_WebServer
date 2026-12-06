@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MOORHAVEN 홈페이지 설계 · 메인에서 내 캐릭터까지</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: auto; max-width: 780px; padding: 32px 20px 64px; background: #191819; color: #eadfce; font: 16px/1.7 "Malgun Gothic", sans-serif; }
+        h1, h2 { font-family: Batang, Georgia, serif; line-height: 1.4; }
+        h2 { margin-top: 36px; }
+        a { color: #f4cf94; }
+        table { width: 100%; border-collapse: collapse; background: #25211e; }
+        caption, th, td { text-align: left; padding: 8px; }
+        th, td { border-bottom: 1px solid #77604a; }
+        code { overflow-wrap: anywhere; }
+    </style>
+</head>
+<body><main>
+    <h1>메인에서 내 캐릭터까지</h1>
+    <p>신규 플레이어는 메인에서 게임 계정을 만들고, 기존 플레이어는 로그인해 자신의 캐릭터를 확인한다. 게임에서 직접 여는 회원가입 주소 <code>/signup/</code>도 계속 지원한다.</p>
+    <p>메인 <code>/</code>에서 계정 메뉴를 선택한다. 로그인은 <code>/login/</code>에서 처리하고, <code>/account/</code>에서 캐릭터를 조회한다. 서버 상태 확인 주소는 <code>/api/v1/health/live</code>다.</p>
+    <h2>페이지별 역할</h2>
+    <table>
+        <thead><tr><th scope="col">주소</th><th scope="col">화면과 주요 동작</th></tr></thead>
+        <tbody>
+            <tr><td><code>/</code></td><td>공개 메인. 달빛 야영지를 넓게 보여 주고 왼쪽에 MOORHAVEN 문장과 메뉴를 놓는다. 방문자에게는 ‘로그인’과 ‘회원가입’, 로그인한 플레이어에게는 ‘내 캐릭터’와 ‘로그아웃’을 표시한다.</td></tr>
+            <tr><td><code>/login/</code></td><td>아이디와 비밀번호를 입력하는 전용 화면. 성공하면 내 캐릭터로 이동하고, 실패하면 폼에서 바로 다시 시도한다. 회원가입과 메인으로 가는 링크를 제공한다.</td></tr>
+            <tr><td><code>/signup/</code></td><td>기존 가입 폼을 사용한다. 완료 화면에는 게임 로그인 안내와 ‘웹에서 로그인’ 링크를 표시한다.</td></tr>
+            <tr><td><code>/account/</code></td><td>로그인한 계정의 캐릭터 이름·레벨·직업을 표시한다. 빈 목록에는 게임에서 첫 캐릭터를 만들라는 안내를 표시한다. 메인 이동과 로그아웃을 제공한다.</td></tr>
+        </tbody>
+    </table>
+    <p>모바일 메인에서는 배경 위에 문장을 두고 그 아래에 메뉴를 한 열로 배치한다. 로그인·가입·캐릭터 화면에는 같은 청동 테두리 패널과 키보드 포커스 스타일을 사용한다.</p>
+    <h2>로그인 상태와 페이지 이동</h2>
+    <ol>
+        <li>방문자가 <code>/account/</code>를 직접 열면 <code>/login/</code>으로 이동한다. 로그인 성공 후 목적지는 <code>/account/</code>로 고정한다.</li>
+        <li>전용 로그인 폼은 기존 <code>POST /api/auth/login</code>을 호출한다. 첫 버전은 같은 탭에서 메인과 캐릭터 화면을 오가고 새로고침할 수 있도록 액세스 토큰과 만료 시각만 <code>sessionStorage</code>에 둔다. 만료 시각은 응답의 <code>expiresIn</code>으로 계산한다. 비밀번호와 리프레시 토큰은 저장하지 않는다.</li>
+        <li>캐릭터 화면은 열릴 때마다 액세스 토큰으로 <code>GET /api/characters</code>를 호출한다. 소유권은 서버가 확인한다. 인증 만료 또는 접근 거부 시 목록과 탭의 인증 상태를 지우고 로그인으로 안내한다. 연결 오류에는 같은 화면에서 조회를 다시 시도할 수 있게 한다.</li>
+        <li>로그아웃하면 탭의 토큰과 표시 중인 목록을 지우고 메인으로 이동한다. 뒤로 가기로 복원된 화면도 인증 상태를 다시 검사한다. 이 방식의 로그아웃 범위는 현재 탭이다.</li>
+    </ol>
+    <h2>내 캐릭터 화면 예시</h2>
+    <table>
+        <caption>캐릭터 한 명을 보유한 경우의 예시 데이터</caption>
+        <thead><tr><th>캐릭터 이름</th><th>레벨</th><th>직업</th></tr></thead>
+        <tbody><tr><td>아린</td><td>1</td><td>전사</td></tr></tbody>
+    </table>
+    <h2>구현 순서</h2>
+    <ol>
+        <li><code>wwwroot/index.html</code>을 만들고 <code>Program.cs</code>에서 기존 루트 텍스트 응답을 정리한다. 상태 확인은 기존 <code>/api/v1/health/live</code>에서 제공한다. <code>tests/smoke_test.py</code>의 루트 기대값도 메인 HTML과 메뉴 링크로 변경한다.</li>
+        <li><code>wwwroot/login/</code>에 전용 폼을 만들고, <code>account/</code>의 로그인 요청 코드를 옮긴다. 탭 인증 상태 읽기·저장·삭제는 <code>shared/auth.js</code>에서 공유한다.</li>
+        <li><code>account/</code>는 캐릭터 조회와 결과 표시에 집중한다. 응답 순서대로 <code>displayName</code>, <code>level</code>, <code>className</code>을 표시한다. <code>signup/</code>의 완료 링크와 각 페이지의 메인 링크를 연결한다.</li>
+        <li>기존 <code>shared/player.css</code>와 <code>shared/images/</code>의 웹용 이미지를 재사용한다. 메인 전용 레이아웃은 별도 CSS에 둔다.</li>
+    </ol>
+    <h2>완료 기준</h2>
+    <ul>
+        <li>메인 → 회원가입 → 로그인 → 빈 목록, 메인 → 로그인 → 기존 캐릭터 목록이 각각 이어진다.</li>
+        <li>비로그인 직접 접근, 잘못된 비밀번호, 만료 후 재로그인, 조회 실패 후 재시도를 각각 확인한다.</li>
+        <li>같은 탭에서 새로고침하면 유효한 로그인 상태가 이어진다. 로그아웃 후 뒤로 가거나 계정을 바꾸면 이전 목록이 보이지 않는다.</li>
+        <li>320px 너비에서 메뉴와 긴 캐릭터 이름이 잘리지 않고 키보드만으로 가입·로그인·조회·로그아웃을 마칠 수 있다.</li>
+    </ul>
+</main></body>
+</html>
