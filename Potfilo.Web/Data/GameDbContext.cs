@@ -28,6 +28,20 @@ public sealed class GameDbContext(DbContextOptions<GameDbContext> options) : DbC
     {
         await Database.EnsureCreatedAsync();
 
+        // EnsureCreated does not add tables to existing databases.
+        await Database.ExecuteSqlRawAsync("""
+            CREATE TABLE IF NOT EXISTS character_play_state (
+                character_id TEXT PRIMARY KEY NOT NULL REFERENCES characters(character_id) ON DELETE CASCADE,
+                invested_strength INTEGER NOT NULL,
+                invested_dexterity INTEGER NOT NULL,
+                invested_vitality INTEGER NOT NULL,
+                invested_intelligence INTEGER NOT NULL,
+                current_hp REAL NULL,
+                current_mana REAL NULL,
+                current_stamina REAL NULL
+            )
+            """);
+
         // EnsureCreated does not add columns to databases from older versions.
         await using var transaction = await Database.BeginTransactionAsync();
         var hasDeletedAt = await Database.SqlQueryRaw<int>(
@@ -73,6 +87,8 @@ public sealed class GameDbContext(DbContextOptions<GameDbContext> options) : DbC
 
         modelBuilder.Entity<CharacterClass>().HasKey(row => row.ClassKey);
         var characters = modelBuilder.Entity<Character>();
+        modelBuilder.Entity<CharacterPlayState>().HasOne<Character>().WithOne()
+            .HasForeignKey<CharacterPlayState>(state => state.CharacterId);
         characters.HasKey(row => row.CharacterId);
         characters.HasOne<Account>().WithMany().HasForeignKey(row => row.AccountId).OnDelete(DeleteBehavior.NoAction);
         characters.HasOne<CharacterClass>().WithMany().HasForeignKey(row => row.ClassKey).OnDelete(DeleteBehavior.NoAction);
@@ -160,13 +176,13 @@ public sealed class GameDbContext(DbContextOptions<GameDbContext> options) : DbC
 
         var affixes = modelBuilder.Entity<ItemAffix>();
         affixes.HasKey(row => new { row.ItemUid, row.AffixNo });
-        affixes.HasOne<CharacterItem>().WithMany().HasForeignKey(row => row.ItemUid).OnDelete(DeleteBehavior.NoAction);
+        affixes.HasOne<CharacterItem>().WithMany(item => item.Affixes).HasForeignKey(row => row.ItemUid).OnDelete(DeleteBehavior.NoAction);
         affixes.HasOne<AffixDefinition>().WithMany().HasForeignKey(row => row.AffixRowKey).OnDelete(DeleteBehavior.NoAction);
         affixes.ToTable(table => table.HasCheckConstraint("ck_item_affixes_number", "affix_no >= 0"));
 
         var modifiers = modelBuilder.Entity<AffixModifier>();
         modifiers.HasKey(row => new { row.ItemUid, row.AffixNo, row.ModifierNo });
-        modifiers.HasOne<ItemAffix>().WithMany().HasForeignKey(row => new { row.ItemUid, row.AffixNo }).OnDelete(DeleteBehavior.NoAction);
+        modifiers.HasOne<ItemAffix>().WithMany(affix => affix.Modifiers).HasForeignKey(row => new { row.ItemUid, row.AffixNo }).OnDelete(DeleteBehavior.NoAction);
         modifiers.ToTable(table => table.HasCheckConstraint("ck_affix_modifiers_number", "modifier_no >= 0"));
     }
 

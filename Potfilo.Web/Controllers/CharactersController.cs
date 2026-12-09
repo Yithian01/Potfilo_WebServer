@@ -76,6 +76,46 @@ public sealed class CharactersController(GameDbContext db) : ControllerBase
         return Ok(roster);
     }
 
+    [HttpGet("{characterId:guid}/ingame-data")]
+    [ProducesResponseType<CharacterInGameDataResponse>(StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status401Unauthorized)]
+    [ProducesResponseType(StatusCodes.Status403Forbidden)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
+    public async Task<ActionResult<CharacterInGameDataResponse>> GetInGameData(
+        Guid characterId, CancellationToken cancellation)
+    {
+        if (!Guid.TryParse(User.FindFirstValue(ClaimTypes.NameIdentifier), out var accountId))
+            return Unauthorized();
+
+        // Read the character, placements and rolled values from one SQLite snapshot.
+        await using var transaction = await db.Database.BeginTransactionAsync(cancellation);
+        var character = await ActiveCharactersFor(accountId).AsNoTracking()
+            .Where(character => character.CharacterId == characterId)
+            .SingleOrDefaultAsync(cancellation);
+        if (character is null)
+            return NotFound();
+
+        var state = await db.Set<CharacterPlayState>().AsNoTracking()
+            .SingleOrDefaultAsync(row => row.CharacterId == characterId, cancellation);
+        var items = await db.CharacterItems.AsNoTracking()
+            .Where(item => item.CharacterId == characterId)
+            .OrderBy(item => item.ItemUid)
+            .Select(item => new OwnedItem(item.ItemUid, item.DefinitionKey, item.Quantity, item.ItemLevel,
+                item.QualityKey, item.Location, item.SlotKey, item.GridX, item.GridY,
+                item.Affixes.OrderBy(affix => affix.AffixNo)
+                    .Select(affix => new RolledAffix(affix.AffixRowKey,
+                        affix.Modifiers.OrderBy(modifier => modifier.ModifierNo)
+                            .Select(modifier => new RolledModifier(modifier.StatKey, modifier.OperationKey,
+                                modifier.StatValue)).ToList())).ToList()))
+            .ToListAsync(cancellation);
+        await transaction.CommitAsync(cancellation);
+
+        return Ok(new CharacterInGameDataResponse(character.CharacterId, character.DisplayName, character.ClassKey,
+            character.Level, character.Experience, new InvestedAttributes(state?.InvestedStrength ?? 0,
+                state?.InvestedDexterity ?? 0, state?.InvestedVitality ?? 0, state?.InvestedIntelligence ?? 0),
+            new CurrentResources(state?.CurrentHp, state?.CurrentMana, state?.CurrentStamina), items));
+    }
+
     [HttpPost]
     [ProducesResponseType<CharacterPreviewResponse>(StatusCodes.Status201Created)]
     [ProducesResponseType(StatusCodes.Status401Unauthorized)]

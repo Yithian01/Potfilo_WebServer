@@ -6,6 +6,8 @@ namespace Potfilo.Web.Models.Items;
 [Table("item_affixes")]
 public sealed class ItemAffix
 {
+    public List<AffixModifier> Modifiers { get; } = [];
+
     [Column("item_uid")]
     public Guid ItemUid { get; set; }
 
